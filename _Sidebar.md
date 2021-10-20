@@ -54,12 +54,6 @@
 
 ***
 
-# FAQ
-
-  * [Feature datasheet](OSPOS-complete-feature-datasheet)
-
-***
-
 ## [Installation Extra Guides](Getting-Started-installations#other-install-guides)
 
   * [Installing "opensourcepos" in windows and localhost](https://github.com/opensourcepos/opensourcepos/wiki/Installing-%22opensourcepos%22-in-windows-and-localhost)
