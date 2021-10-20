@@ -56,7 +56,6 @@
 
 ## [Installation Extra Guides](Getting-Started-installations#other-install-guides)
 
-  * [Installing "opensourcepos" in windows and localhost](https://github.com/opensourcepos/opensourcepos/wiki/Installing-%22opensourcepos%22-in-windows-and-localhost)
   * [Local Deployment using LEMP](https://github.com/opensourcepos/opensourcepos/wiki/Local-Deployment-using-LEMP)
   * [Local Deployment using MAMP for Windows](https://github.com/opensourcepos/opensourcepos/wiki/Local-Deployment-using-MAMP-for-Windows)
   * [Local Deployment using Xampp](https://github.com/opensourcepos/opensourcepos/wiki/OSPOS-using-Xampp-(recommended-for-testing-or-local-use-only).)
