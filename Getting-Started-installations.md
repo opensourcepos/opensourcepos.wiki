@@ -3,8 +3,6 @@
   * 🖳 [Local Docker Deploy Install](#local-docker-install)
 * 📶 [Cloud Install](#cloud-install)
   * 🖧 [Cloud Deploy Installation](#cloud-deploy-installation)
-* [Professional Install](#professional-install)
-  * [Local Professional Install](#professional-local-install)
   * [Others OSs Install guides](#other-install-guides)
 
 **After reading this read also [Getting Started Usage](Getting-Started-usage)** 
