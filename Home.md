@@ -35,9 +35,4 @@ If you need assistance you can create [a support ticket by clicking here](https:
 
 The documentation of [installation, development and technical and / or advanced aspects](OSPOS-development-index) is in the specific documentation wiki [OSPOS-development-index](OSPOS-development-index), it is warned that for this area it is required to read a lot and be attentive to the respective information.
 
-### Minimum Server Requirements
-
-* PHP version 7.2+ (openssl, curl, gd, intl and bcmath)
-* MySQL 5.5+ or MariaDB 10.1+
-* Apache 2+, lighttpd or nginx
 
