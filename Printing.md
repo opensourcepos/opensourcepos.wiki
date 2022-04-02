@@ -13,6 +13,10 @@ The printing depends of the print setup and the print behavior..
   * [Fiscal printing](#fiscal-printing)
 
 ## FAQ's
+* Why cant I adjust the print settings in OSPOS> configuration > receipt?
+> <img src="https://user-images.githubusercontent.com/38707933/161402193-4201e802-d995-4abd-ad65-f1703daf7b0d.png" width="200">
+
+> These settings are only available if you have setup [Advanced and Autoprinting](#advanced-and-autoprinting). Auto printing prevents the print-dialog box from appearing allowing OSPOS to print receipts without you prompting it at the end of a sale.
 
 ## General Printing Support
 
@@ -93,7 +97,7 @@ Remember that the printer its recommended 75mm paper setup.
 
 Advanced printing allows set margins, and the "direct printer" to, only by selecting the "Order" format.
 
-This feature is currently available in combination with browsers Palemoon, Icecat, Iceweasel, Firefox and with some little changes in Chrome. For most modern browsers another way to do by changing deep settings in firefox `about:config` interface options.
+This feature is currently available in combination with browsers Palemoon, Icecat, Iceweasel, Waterfox, Firefox and with some little changes in Chrome. For most modern browsers another way to do by changing deep settings in firefox `about:config` interface options.
 
   * [Firefox, Palemon, Icecat](#firefox-palemoon-icecat)
   * [Chrome](#chrome)
