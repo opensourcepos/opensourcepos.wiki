@@ -28,6 +28,7 @@
       * [Stocktake](Stocktake)
     * [Sales](Getting-Started-usage#4-sales)
       * [Sales Restaurant](Sales-Restaurant)
+      * [Sales Modes](Sales-Modes)
     * [Expenses](Expenses)
   * [Hardware support](Supported-hardware-datasheet)
     * [Printing general info](Printing)
