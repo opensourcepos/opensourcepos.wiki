@@ -56,7 +56,7 @@ Unless margings and show dialog printing rest of the options are self explanator
   * [Fiscal printing](#fiscal-printing)
 
 
-### Preparation printing for firefox/palemoon
+### Preparation printing for firefox/palemoon/waterfox classic
 
 1. download, configure and install the printer in the OS, and config that can print a simple letter at least.
 2. In firefox, Palemoon, Icecat click the menu button at top right of screen (three horizontal bars)
@@ -65,18 +65,6 @@ Unless margings and show dialog printing rest of the options are self explanator
 5. Click Margins & Header/Footer
 6. Set all margins to 0.
 7. Set Headers and Footers to --Blank--
-
-### Waterfox Classic
-1. Download [Waterfox Classic](https://classic.waterfox.net/#:~:text=Waterfox%20Classic%20is%20a%20legacy,of%20XPCOM%20and%20XUL%20extensions.)
-2. Download [JS-Print-Setup](https://web.archive.org/web/20171005165505/https://addons.mozilla.org/en-US/firefox/addon/js-print-setup/) This is a repository of deprecated Firefox add-ons
-> <img src="https://user-images.githubusercontent.com/38707933/161368065-eb688413-85ff-48aa-ab82-d606b7a26e10.png" width="300">
-> Select download anyway.
-3. Install JS-Print-Setup in Waterfox
-* 
-Coming soon!!!
-
-
-
 
 ### Preparing printing for Chome/Chromium
 
@@ -121,6 +109,29 @@ Go to Store config and reselect the printers, occasionally had to select a diffe
 Then go back and select the correct printer. Then submit.
 
 **Alternate second way for newer browsers**: Type about:config at Firefox’s/Palemoon's location bar and hit Enter. Right click at anywhere on the page and select New > Boolean.  Enter the preference name as print.always_print_silent and click OK. Then set the boolean value to true. Restart firefox. This need that the default OS printer must be the desired receipt printer.
+
+### Waterfox Classic
+1. Download [Waterfox Classic](https://classic.waterfox.net/#:~:text=Waterfox%20Classic%20is%20a%20legacy,of%20XPCOM%20and%20XUL%20extensions.)
+
+2. Download [JS-Print-Setup](https://web.archive.org/web/20171005165505/https://addons.mozilla.org/en-US/firefox/addon/js-print-setup/) This is a repository of deprecated Firefox add-ons
+> <img src="https://user-images.githubusercontent.com/38707933/161368065-eb688413-85ff-48aa-ab82-d606b7a26e10.png" width="300">
+> Select download anyway.
+
+3. Install JS-Print-Setup in Waterfox
+* In the menu button at top right of screen (three horizontal bars) select _**'Add-ons'**_
+> <img src="https://user-images.githubusercontent.com/38707933/161379852-0d3add7e-a861-48bc-9962-405b6b4e6c76.png" width="300">
+* In the settings menu (cog/settings icon) select **_'Install Add-on From File...'_**
+> <img src="https://user-images.githubusercontent.com/38707933/161379863-d387b19d-8785-4af2-8d7f-7eef622a707e.png" width="300">
+* Accept any warnings (if you're comfortable to do so!)
+> <img src="https://user-images.githubusercontent.com/38707933/161379874-1d5d3f23-7075-43e6-8a08-0bee9f06fbe6.png" width="300">
+* You will now see JS-Print as an installed Add-on
+* Restart Waterfox.
+> <img src="https://user-images.githubusercontent.com/38707933/161379882-9d1d7825-0835-40fc-9f36-1cb99b47cc56.png" width="300">
+4. Check OSPOS > Configuration > Receipt
+* Ensure everything from _**'Show Print Dialog'**_ and below can now be edited.
+> <img src="https://user-images.githubusercontent.com/38707933/161379886-cef08bee-de12-414d-8a32-f0c3ac371d3a.png" width="300">
+
+5. Select your printers and adjust your margins and **_'Submit'_**
 
 ### Chrome
 
