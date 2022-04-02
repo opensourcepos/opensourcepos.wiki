@@ -100,6 +100,7 @@ Advanced printing allows set margins, and the "direct printer" to, only by selec
 This feature is currently available in combination with browsers Palemoon, Icecat, Iceweasel, Waterfox, Firefox and with some little changes in Chrome. For most modern browsers another way to do by changing deep settings in firefox `about:config` interface options.
 
   * [Firefox, Palemon, Icecat](#firefox-palemoon-icecat)
+  * [Waterfox Classic](#waterfox-classic)
   * [Chrome](#chrome)
   * [Fiscal printing](#fiscal-printing)
 
