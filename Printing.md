@@ -8,6 +8,7 @@ The printing depends of the print setup and the print behavior..
   * [Preparing printing for Chome/Chromium](#preparing-printing-for-chomechromium)
 * [Advanced and Autoprinting](#advanced-and-autoprinting)
   * [Firefox, Palemon, Icecat](#firefox-palemoon-icecat)
+  * [Waterfox Classic](#waterfox-classic)
   * [Chrome](#chrome)
   * [Fiscal printing](#fiscal-printing)
 
