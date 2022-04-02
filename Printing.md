@@ -1,5 +1,5 @@
 The printing depends of the print setup and the print behavior.. 
-  * [FAQ's](#faq's)
+  * [FAQ's](#faqs)
   * [General Printing Support](#general-printing-support)
   * [Device Printing Support](#device-printing-support)
   * [Barcode Printing Support](#barcode-printing)
