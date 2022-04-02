@@ -66,6 +66,18 @@ Unless margings and show dialog printing rest of the options are self explanator
 6. Set all margins to 0.
 7. Set Headers and Footers to --Blank--
 
+### Waterfox Classic
+1. Download [Waterfox Classic](https://classic.waterfox.net/#:~:text=Waterfox%20Classic%20is%20a%20legacy,of%20XPCOM%20and%20XUL%20extensions.)
+2. Download [JS-Print-Setup](https://web.archive.org/web/20171005165505/https://addons.mozilla.org/en-US/firefox/addon/js-print-setup/) This is a repository of deprecated Firefox add-ons
+> <img src="https://user-images.githubusercontent.com/38707933/161368065-eb688413-85ff-48aa-ab82-d606b7a26e10.png" width="300">
+> Select download anyway.
+3. Install JS-Print-Setup in Waterfox
+* 
+Coming soon!!!
+
+
+
+
 ### Preparing printing for Chome/Chromium
 
 1. download, configure and install the printer in the OS, and confir that can print a simple letter at least.
