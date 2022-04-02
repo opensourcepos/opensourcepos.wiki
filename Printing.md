@@ -53,6 +53,7 @@ Unless margings and show dialog printing rest of the options are self explanator
   * [Preparing printing for Chome/Chromium](#preparing-printing-for-chomechromium)
 * [Advanced and Autoprinting](#advanced-and-autoprinting)
   * [Firefox, Palemon, Icecat](#firefox-palemoon-icecat)
+  * [Waterfox Classic](#waterfox-classic)
   * [Chrome](#chrome)
   * [Fiscal printing](#fiscal-printing)
 
@@ -60,7 +61,7 @@ Unless margings and show dialog printing rest of the options are self explanator
 ### Preparation printing for firefox/palemoon/waterfox classic
 
 1. download, configure and install the printer in the OS, and config that can print a simple letter at least.
-2. In firefox, Palemoon, Icecat click the menu button at top right of screen (three horizontal bars)
+2. In the browser click the menu button at top right of screen (three horizontal bars)
 3. Choose Print
 4. Click Page Setup (Make sure print background images is unchecked)
 5. Click Margins & Header/Footer
