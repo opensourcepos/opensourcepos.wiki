@@ -48,7 +48,7 @@ OSPOS is a web applications software, **two parts, a client rendering side and a
 |websoftware  | PHP  | 7.2  | 7.4 | Need mycrypt/openssl, curl and mysql modules actived.  |
 |Machine    | PC/MAC/RasberryPi/Daruma | year of 2010    | year of 2012 | Recent hardware with enough RAM and fast storage  |
 
-Please refers to the [DOCS-USERS-Getting-Started-installations](DOCS-USERS-Getting-Started-installations) wiki page for normal install. For Development install plese refers to the [Development Environment page wiki (click here)](OSPOS-Environment-Development) and then when ready go back here.
+Please refers to the [DOCS-USERS-Getting-Started-installations](DOCS-USERS-Getting-Started-installations) wiki page for normal install. For Development install please refers to the [Development Environment page wiki (click here)](OSPOS-Environment-Development) and then when ready go back here.
 
 ## Tech: Architecture
 
