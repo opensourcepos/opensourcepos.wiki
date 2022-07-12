@@ -29,7 +29,9 @@ AllowOverride All Directory /var/www/>
         Require all granted
 </Directory>
 20. systemctl restart apache2
+
 21. sudo nano /etc/php/7.4/apache2/php.ini
+
 22. enabled or added the following:
 extension=intl
 extension=gd
@@ -37,4 +39,5 @@ extension=openssl
 extension=bcmath
 extension=curl
 extension=mysql
+
 23. systemctl restart apache2
