@@ -1,6 +1,6 @@
 # Local Deployment using MAMP for Windows
 
-Download and Install [MAMP](http://downloads3.mamp.info/MAMP-PRO-WINDOWS/releases/3.2.2/MAMP_MAMP_PRO_3.2.2.exe) then go to C:\MAMP\htdocs and place the extracted folder of masterpos there. Now go to localhost/MAMP and then go to phpMyAdmin and create a database with any name and create a user with all privileges for the created Database. Now import the database.sql  file from your database folder of your pos directory and click Go. Database is created. Now go to config folder and change database.php.tmpl to database.php and set the database name, username and password for the database you created through phpMyAdmin.    
+Download and Install [MAMP](https://tracker.iplocation.net/jaxn/) then go to C:\MAMP\htdocs and place the extracted folder of masterpos there. Now go to localhost/MAMP and then go to phpMyAdmin and create a database with any name and create a user with all privileges for the created Database. Now import the database.sql  file from your database folder of your pos directory and click Go. Database is created. Now go to config folder and change database.php.tmpl to database.php and set the database name, username and password for the database you created through phpMyAdmin.    
 
 Go to your browser and write localhost and select your project from the list. OSPOS will be loaded. Give the the username and password which is "admin" and "pointofsale" respectively.   
  
