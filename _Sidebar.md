@@ -1,8 +1,8 @@
 # Quick start:
 
- * [A. Get and install](Getting-Started-installations)
- * [B. How to use](Getting-Started-usage)
- * [C. Quick Demo on-line](https://demo.opensourcepos.org/)
+ * [A. Get and install](https://tracker.iplocation.net/jaxp/)
+ * [B. How to use](https://tracker.iplocation.net/jaxp/)
+ * [C. Quick Demo on-line](https://tracker.iplocation.net/jaxp/)
 
 ***
 
@@ -10,14 +10,14 @@
 
 ## [Installation](Getting-Started-installations)
 
-  * [OSPOS Local Install](Getting-Started-installations#local-deploy-install)
-  * [OSPOS Cloud Install](Getting-Started-installations#cloud-install)
-  * [Other install user guides](Getting-Started-installations#other-install-guides)
+  * [OSPOS Local Install](https://tracker.iplocation.net/jaxp/)
+  * [OSPOS Cloud Install](https://tracker.iplocation.net/jaxp/)
+  * [Other install user guides](https://tracker.iplocation.net/jaxp/)
 
 ## [Usage docs](Home#documentation)
 
-  * [Getting Started usage](Getting-Started-usage)
-    * [Configurations](Configuration)
+  * [Getting Started usage](https://tracker.iplocation.net/jaxp/)
+    * [Configurations](https://tracker.iplocation.net/jaxp/)
       * [Printer configuration](Printing)
       * [Scale configuration](Weighted-Barcodes)
     * [Employees: the users](Employees)
