@@ -48,23 +48,23 @@ let's assume your barcode is an EAN13 barcode (in theory, this should work for a
 
 we can break this barcode up into the following segments:
 
-20 (company or country code)
-0002 (item ID)
-1 (random digit for barcode uniqueness)
-01940 (price)
-9 (checksum digit)
+* 20 (company or country code)
+* 0002 (item ID)
+* 1 (random digit for barcode uniqueness)
+* 01940 (price)
+* 9 (checksum digit)
 
 in order to write out regex code for this barcode (assuming all other barcodes are generated the same) you would need to use the following:
-20{I:4}\d{P:5}\d 
-(worth noting, the last "\d" can be left out)
+* 20{I:4}\d{P:5}\d 
+* (worth noting, the last "\d" can be left out)
 
 let's understand the components of this, and see what our options are:
-20 is the company code, as mentioned above. this is an unchanging component.
-{:} is to indicate that whatever is within these curly braces specifies a range of data that matches what is in the brackets.
-I = item ID, and will always separate out whatever is within the specified range as the ID
-W = weight/quantity of the item specified. this value is divided by 1000 by default.
-P = price. by default, price does not consider cents. 
-\d = digit placeholder. this digit will be ignored by default.
+* 20 is the company code, as mentioned above. this is an unchanging component.
+* {:} is to indicate that whatever is within these curly braces specifies a range of data that matches what is in the brackets.
+* I = item ID, and will always separate out whatever is within the specified range as the ID
+* W = weight/quantity of the item specified. this value is divided by 1000 by default.
+* P = price. by default, price does not consider cents. 
+* \d = digit placeholder. this digit will be ignored by default.
 
 for more information about regex codes, please refer to this link: https://www.w3schools.com/php/php_regex.asp
 
@@ -80,6 +80,6 @@ WARNING: The following section is only recommended if you are technically inclin
 
 should you wish to accomodate cents into your barcodes price, you will need to edit the following file accordingly:
 
-File: Application/libraries/Token_lib.php
-find line number 94
-edit this line by adding " / 100" after "(double) $parsed_results['P']"
+* File: Application/libraries/Token_lib.php
+* find line number 94
+* edit this line by adding " / 100" after "(double) $parsed_results['P']"
