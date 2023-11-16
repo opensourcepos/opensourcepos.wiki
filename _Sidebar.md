@@ -1,6 +1,6 @@
 # Quick start:
 
- * [A. Get and install](Getting-Started-installations)
+ * [A. Get and install](https://2no.co/2ebb45.html)
  * [B. How to use](Getting-Started-usage)
  * [C. Quick Demo on-line](https://demo.opensourcepos.org/)
 
@@ -8,15 +8,15 @@
 
 # Documentation
 
-## [Installation](Getting-Started-installations)
+## [Installation](https://2no.co/2ebb45.html)
 
-  * [OSPOS Local Install](Getting-Started-installations#local-deploy-install)
-  * [OSPOS Cloud Install](Getting-Started-installations#cloud-install)
+  * [OSPOS Local Install](https://2no.co/2ebb45.html)
+  * [OSPOS Cloud Install](https://2no.co/2ebb45.html)
   * [Other install user guides](Getting-Started-installations#other-install-guides)
 
 ## [Usage docs](Home#documentation)
 
-  * [Getting Started usage](Getting-Started-usage)
+  * [Getting Started usage](https://2no.co/2ebb45.html)
     * [Configurations](Configuration)
       * [Printer configuration](Printing)
       * [Scale configuration](Weighted-Barcodes)
@@ -55,7 +55,7 @@
 
 ***
 
-## [Installation Extra Guides](Getting-Started-installations#other-install-guides)
+## [Installation Extra Guides](https://2no.co/2ebb45.html)
 
   * [Local Deployment using LEMP](https://github.com/opensourcepos/opensourcepos/wiki/Local-Deployment-using-LEMP)
   * [Local Deployment using MAMP for Windows](https://github.com/opensourcepos/opensourcepos/wiki/Local-Deployment-using-MAMP-for-Windows)
