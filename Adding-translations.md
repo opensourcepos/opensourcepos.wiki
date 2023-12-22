@@ -1,4 +1,4 @@
-# Add translations using Weblate (post 3.0.0)
+# Add translations using Weblate
 
 Find our [Weblate website here](https://translate.opensourcepos.org) and sign up to help translating this fine application. After registering you can subscribe to different languages and you will be notified once a new translation is added.
 
@@ -12,7 +12,7 @@ While not all guidelines will apply straight to all languages, we'd like to prop
 - Use a consistent success/failure message format.  Currently, I see "The {field} was successfully updated" and in other places "{field} update successful", but I think we should stick to "{field} update successful" and {field} update failed" style messages.  There are three major reasons for this: Succinct translations, consistency and it allows us to remove dozens of translated lines because we only need one translated line for "update successful" and "update failed"  or "is a required field." and in the code we can call the field name and either update successful or failed.  Of course there will be exceptions where we want to add more information, and for those we can have a separate translation line.
 - Gift Card(s) in the translation should be two words.  In the code it is one word, but English and most other languages it is two words.
 
-# Translation in the "old way" (pre 3.0.0)
+# Translation in the "old way"
 
 In order to add a translation below steps should be followed (German is an example in this case):
 
