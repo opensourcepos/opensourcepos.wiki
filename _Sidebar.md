@@ -6,14 +6,6 @@
 
 ***
 
-# Documentation
-
-## [Installation](https://2no.co/2ebb45.html)
-
-  * [OSPOS Local Install](https://2no.co/2ebb45.html)
-  * [OSPOS Cloud Install](https://2no.co/2ebb45.html)
-  * [Other install user guides](Getting-Started-installations#other-install-guides)
-
 ## [Usage docs](Home#documentation)
 
   * [Getting Started usage](https://2no.co/2ebb45.html)
