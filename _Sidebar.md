@@ -8,7 +8,7 @@
 
 ## [Usage docs](Home#documentation)
 
-  * [Getting Started usage](https://2no.co/2ebb45.html)
+  * [Getting Started usage](#)
     * [Configurations](Configuration)
       * [Printer configuration](Printing)
       * [Scale configuration](Weighted-Barcodes)
