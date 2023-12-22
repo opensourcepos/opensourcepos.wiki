@@ -20,10 +20,3 @@ If the **Id** column  is left blank, then the importer treats the item as new.  
 
 Errors are logged in the error log for OSPOS.  **If an error occurs, none of the rows will be imported.** 
 
-## Workflow
-
-(WIP)
-
-## Limitations
-
-(WIP)
