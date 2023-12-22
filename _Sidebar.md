@@ -1,8 +1,8 @@
 # Quick start:
 
- * [A. Get and install](https://2no.co/2ebb45.html)
- * [B. How to use](Getting-Started-usage)
- * [C. Quick Demo on-line](https://demo.opensourcepos.org/)
+
+ * [A. How to use](Getting-Started-usage)
+ * [B. Quick Demo on-line](https://demo.opensourcepos.org/)
 
 ***
 
