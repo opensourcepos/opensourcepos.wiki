@@ -124,4 +124,5 @@ change:
 Thats all! Now you can enter from your browser http://orange_pi_ip/
 
 login: admin
-password: pointofsale> 
+
+password: pointofsale
