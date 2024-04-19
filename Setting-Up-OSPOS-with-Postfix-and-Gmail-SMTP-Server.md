@@ -65,10 +65,12 @@ To restart Postfix, run following command:
 
 In OSPOS, under SETTINGS > CONFIGURATION > SETUP&CONF > EMAIL set:
 
+```
 Protocol: smtp
 SMTP Server: localhost
 SMTP Port: 25
 SMTP Encryption: None 
+```
 
 Leave the rest blank and submit. 
 
