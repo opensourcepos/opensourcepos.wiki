@@ -55,5 +55,6 @@
   * [Deployment of OSPOS with LEMP on Raspberry Pi 3 Model B](https://github.com/opensourcepos/opensourcepos/wiki/OSPOS-EXTRAS-Deployment-of-OSPOS-with-LEMP-on-Raspberry-Pi-3-Model-B)
   * [Installing on Raspberry PI Orange PI (Headless OSPOS)](https://github.com/opensourcepos/opensourcepos/wiki/Installing-on-Raspberry-PI---Orange-PI-(Headless-OSPOS))
   * [Local Deployment using Ubuntu 20.04.4 LTS](https://github.com/opensourcepos/opensourcepos/wiki/Ubuntu-20.04.4-LTS-Install)
+  * [OSPOS with Postfix and Gmail SMTP Server](https://github.com/opensourcepos/opensourcepos/wiki/Ubuntu-20.04.4-LTS-Install)
 
 ***
