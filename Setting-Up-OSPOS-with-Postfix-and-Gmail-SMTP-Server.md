@@ -37,7 +37,9 @@ To create password file, run following command:
 
 Then add following line to the file:
 
-`[smtp.gmail.com]:587 your_email@gmail.com:your_app_password`
+```
+[smtp.gmail.com]:587 your_email@gmail.com:your_app_password
+```
 
 Ensure you have a space between 587 and _your_email_ and no spaces after _your_app_password_.
 
