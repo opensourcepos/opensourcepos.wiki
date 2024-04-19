@@ -51,7 +51,7 @@ Set the permissions with:
 
 Next, run following command to create a hash map of password file:
 
-**`sudo postmap /etc/postfix/sasl_passwd``**
+**`sudo postmap /etc/postfix/sasl_passwd`**
 
 This command will create a new file called sasl_passwd.db in same directory as sasl_passwd file.
 
