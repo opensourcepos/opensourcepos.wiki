@@ -6,7 +6,7 @@ You need 2-Step Verification on your Google Account and will need to request an 
 
 **https://support.google.com/accounts/answer/185833**
 
-After enabling "Less Secure Apps" on your Gmail account, next step is to install Postfix on your Ubuntu system. You can do this by running following command:
+After enabling "Less Secure Apps" on your Gmail account, next step is to install Postfix on your Linux Mint system. You can do this by running following command:
 
 **`sudo apt-get install postfix`**
 
