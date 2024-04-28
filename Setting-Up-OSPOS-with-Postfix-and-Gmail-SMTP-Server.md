@@ -1,6 +1,4 @@
-# Setup Postfix to work with Gmail on Linux Mint 21.3 Cinnamon
-
-_This is for a local install of OSPOS on Linux Mint_
+# Setup Postfix to work with Gmail on Linux Mint 21.3 Cinnamon, Ubuntu 22.04.4 LTS, or Ubuntu 24.04 LTS
 
 You need 2-Step Verification on your Google Account and will need to request an app password to use Gmail:
 
