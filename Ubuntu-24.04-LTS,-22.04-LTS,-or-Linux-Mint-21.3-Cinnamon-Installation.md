@@ -42,7 +42,7 @@ Create the OSPOS user and database:
 
 Download V3.3.9 of OSPOS from the releases section @ https://github.com/opensourcepos/opensourcepos/releases/tag/3.3.9
 
-Put the V3.3.9 zip file in your Downloads folder then rename it to **ospos.zip **
+Put the V3.3.9 zip file in your Downloads folder then rename it to **ospos.zip**
 
 Unzip all the files from the release zip file to /var/www/html/ folder.
 
