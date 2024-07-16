@@ -47,7 +47,7 @@
 
 ***
 
-## [Installation Extra Guides](https://2no.co/2ebb45.html)
+# Installation Extra Guides
 
   * [Local Deployment using LEMP](https://github.com/opensourcepos/opensourcepos/wiki/Local-Deployment-using-LEMP)
   * [Local Deployment using MAMP for Windows](https://github.com/opensourcepos/opensourcepos/wiki/Local-Deployment-using-MAMP-for-Windows)
