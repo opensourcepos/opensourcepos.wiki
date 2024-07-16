@@ -57,5 +57,6 @@
   * [Local Deployment using Ubuntu 20.04.4 LTS](https://github.com/opensourcepos/opensourcepos/wiki/Ubuntu-20.04.4-LTS-Install)
   * [OSPOS with Postfix and Gmail SMTP Server](https://github.com/opensourcepos/opensourcepos/wiki/Setting-Up-OSPOS-with-Postfix-and-Gmail-SMTP-Server)
   * [Local Deployment using Ubuntu 24.04 LTS or Linux Mint 21.3](https://github.com/opensourcepos/opensourcepos/wiki/Ubuntu-24.04-LTS,-22.04-LTS,-or-Linux-Mint-21.3-Cinnamon-Installation)
+  * [Upgrading to MySQL 8.x](https://github.com/opensourcepos/opensourcepos/wiki/Upgrading-to-MySQL-8.x)
 
 ***
