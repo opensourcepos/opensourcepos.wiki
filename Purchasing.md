@@ -94,6 +94,7 @@ _Please list industry specific terms with their explanation.  This section will 
   * **Purchase Order Status**, tinyint(2) - This is the status of the purchase order. (0-New, 1-Open, 2-Partial, 3-Fulfilled, 4-Invoiced, 5-Complete, 6-Canceled) 
   * **Purchase Order Type**, tinyint(2) - This is the type of the purchase order. (0-Standard, 1-Replenishment).
   * **Supplier Id**, int(10) - This is the unique identifier for the company (supplier) fulfilling the order.
+  * **Supplier Salesperson**, varchar(32) - This is the name of the supplier's salesperson, so their back office can know who to consult internally about the P. O.
   * **Employee**, int(10) - This is the id of the employee that saved the purchase order.
   * **Comment**, text - This is a comment that can be entered at the time the purchase order is generated or the receiving is saved.
   * **Reference**, varchar(32) -This is a field to enter a document number provided by the supplier that might be used to discuss what was shipped by the vendor.
