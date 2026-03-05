@@ -233,8 +233,8 @@ See [Getting Started Usage](Getting-Started-usage) for detailed configuration.
 
 - [Local Deployment using LEMP (Nginx)](Local-Deployment-using-LEMP)
 - [Local Deployment using MAMP for Windows](Local-Deployment-using-MAMP-for-Windows)
-- [Local Deployment using XAMPP](OSPOS-using-Xampp-(recommended-for-testing-or-local-use-only).)
-- [Deployment on Raspberry Pi](Installing-on-Raspberry-PI---Orange-PI-(Headless-OSPOS))
+- [Local Deployment using XAMPP](XAMPP-Installation.)
+- [Deployment on Raspberry Pi](Raspberry-Pi-Headless-Installation)
 - [Ubuntu 24.04/22.04 LTS Install](Ubuntu-24.04-LTS,-22.04-LTS,-or-Linux-Mint-21.3-Cinnamon-Installation)
 - [Ubuntu 20.04 LTS Install](Ubuntu-20.04.4-LTS-Install)
 
@@ -259,7 +259,7 @@ For more help, see [FAQ in README](https://github.com/opensourcepos/opensourcepo
 
 - [Minimum Server Requirements](Minimum-Server-Requirements)
 - [Getting Started Usage](Getting-Started-usage)
-- [OSPOS Development Index](OSPOS-development-index)
+- [OSPOS Development Index](Development-Index)
 - [Hardware Support](Supported-hardware-datasheet)
 
 ---

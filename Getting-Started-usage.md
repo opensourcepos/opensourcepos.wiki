@@ -1,12 +1,21 @@
-After having successfully [installed (click if not)](Getting-Started-installations) OSPOS and logged in, OSPOS will display a main menu screen.
+# Getting Started - Usage
 
-All those icons are **Modules** that can be enabled or disabled for each **Employees**. The complete list of features per modules are described in the [OSPOS-complete-feature-datasheet](OSPOS-complete-feature-datasheet#complete-list-of-features) wiki page.
+[← Back to Home](Home) | [Installation](Getting-Started-installations)
+
+---
+
+After having successfully [installed](Getting-Started-installations) and logged in, you will see a main menu screen.
+
+All those icons are **Modules** that can be enabled or disabled for each **Employee**. The complete list of features per module is described in the [Complete Feature Datasheet](Complete-feature-datasheet#complete-list-of-features).
+
+## Table of Contents
+
 1. [Configuration](#1-configuration)
 2. [Employees](#2-employees)
-   1. [Permissions](#21-permissions)
+   - [Permissions](#21-permissions)
 3. [Inventory](#3-inventory)
-   1. [Items](#31-items)
-   2. [Kits](#32-kits)
+   - [Items](#31-items)
+   - [Kits](#32-kits)
 4. [Sales](#4-sales)
    1. [Register](#41-sales-normal)
    2. [Restaurant](#42-sales-restaurant)

@@ -1,8 +1,10 @@
-**NOTE: This guide uses outdated PHP versions. OSPOS requires PHP 8.1 to 8.4. Please adapt the PHP version numbers accordingly.**
+**NOTE: This guide uses outdated PHP versions. PHP 8.1 to 8.4 is required. Please adapt the PHP version numbers accordingly.**
 
-**Default Linux, Nginx, MariaDB, PHP 8.1+ & Adminer stack on Raspberry Pi.**
+# Raspberry Pi 3 Model B LEMP Deployment
 
-# 1. Add New Source Repository 
+---
+
+This guide covers deploying with LEMP (Linux, Nginx, MariaDB, PHP) on Raspberry Pi 3 Model B.
 
 For modern PHP versions on Raspberry Pi, you may need to add a repository like `ppa:ondrej/php` on Ubuntu-based systems or use your distribution's package manager.
 

@@ -1,3 +1,9 @@
+# Adding Translations
+
+[← Back to Development Index](Development-Index)
+
+---
+
 The translation process is made by two ways. In normal way translations are made in a web interface, and later this interface API integrates to github.
 
 1. New strings must be added manually to each file in `app/Language` directory and then the interface will sync those new strings.
@@ -7,16 +13,16 @@ That interface is named [Weblate](https://translate.opensourcepos.org) - sign up
 
 [![Translation status](https://translate.opensourcepos.org/widgets/opensourcepos/-/svg-badge.svg)](https://translate.opensourcepos.org/engage/opensourcepos/?utm_source=widget)
 
-## Translation status
+## Translation Status
 
-* [DOCS USERS Getting Started usage](DOCS-USERS-Getting-Started-usage)
-* [OSPOS Complete feature list](OSPOS-complete-feature-datasheet#complete-list-of-features)
+- [Getting Started Usage](DOCS-USERS-Getting-Started-usage)
+- [Complete Feature List](Complete-feature-datasheet#complete-list-of-features)
 
 [![Translation status](https://translate.opensourcepos.org/widgets/opensourcepos/-/multi-green.svg)](https://translate.opensourcepos.org/engage/opensourcepos/?utm_source=widget)
 
-# Translations Guideline
+## Translations Guideline
 
-See also [OSPOS development index: translation section](OSPOS-development-index#always-use-translations-event-hardcoded-strings)
+See also [Development Index: Translations](Development-Index#always-use-translations-event-hardcoded-strings)
 
 While not all guidelines will apply straight to all languages, we'd like to propose a few "Translation Guidelines" to be used and recommended for all translations:
 

@@ -1,11 +1,10 @@
-Development install and preparation need follow those steps:
+# Development Environment
 
-1. Read the [Requirements section in OSPOS Development index](OSPOS-development-index#tech-installation) wiki page, before read here.
-2. Read the [Development index: architecture section](OSPOS-development-index#tech-architecture) first, before read here
-3. After read this document please read the [Development index: code tips and help](OSPOS-development-index#development-code-tips-and-help)
-4. Recommended to learn later the [Error logging in OSPOS](OSPOS-DEVEL-for-Error-Logging-in-OSPOS) to proper debug issues.
+1. Read the [Requirements section in Development Index](Development-Index#server-requirements).
+2. Read the [Architecture section](Development-Index#architecture) first.
+3. After reading this document, read the [Error Logging](Error-Logging) guide.
 
-For **impatients SORRY but must read [OSPOS development index](OSPOS-development-index)** wiki page.
+For the impatient: read the [Development Index](Development-Index) wiki page.
 
 ## Setup using docker
 
@@ -23,7 +22,7 @@ docker-compose -f docker-compose.dev.yml up
 
 Obviously as github does, by pull request, there's no extended process of "reviews", the pull are accepted once any developer of OSPOS revised and confirm works, but try to adhere to coding standard and documentation as described in this document.
 
-Please read the [OSPOS development index code tips and help](OSPOS-development-index#development-code-tips-and-help) wiki page section for more detailed information on.
+Please read the [OSPOS development index code tips and help](Development-Index#development-code-tips-and-help) wiki page section for more detailed information on.
 
 ## Code style
 
@@ -31,7 +30,7 @@ OSPOS tries to adhere to [CodeIgniter 4 coding style](https://codeigniter4.githu
 
 **IMPORTANT**: as discussed in #389, but due OSPOS was a migration from CI3 some portions of the code might not comply yet. Please do not make pull requests only to format old code, do this only if new features are involved.
 
-Always check the [Development code tips and help](OSPOS-development-index#development-code-tips-and-help) for how to code the controllers and views respect the models.
+Always check the [Development code tips and help](Development-Index#development-code-tips-and-help) for how to code the controllers and views respect the models.
 
 ## Code documentation
 
@@ -85,7 +84,7 @@ As a final step you can run npm from the newly created image. Open up a terminal
 
 `docker run -v $(pwd):/data -f Dockerfile.test opensourcepos:test npm install`
 
-Now at this point you can follow the [Development code tips and help](OSPOS-development-index#development-code-tips-and-help) to start making new features to the opensourcepos.
+Now at this point you can follow the [Development code tips and help](Development-Index#development-code-tips-and-help) to start making new features to the opensourcepos.
 
 ## Debugging PHP using XDebug and Docker
 
@@ -97,6 +96,6 @@ After the container is launched the xdebug connection should be available on por
 
 # See also: 
 
-* [Development index](OSPOS-development-index#tech-architecture)
-* [Development code tips and help](OSPOS-development-index#development-code-tips-and-help)
-* [Error logging in OSPOS](OSPOS-DEVEL-for-Error-Logging-in-OSPOS)
+* [Development index](Development-Index#tech-architecture)
+* [Development code tips and help](Development-Index#development-code-tips-and-help)
+* [Error logging in OSPOS](Error-Logging)

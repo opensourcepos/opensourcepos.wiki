@@ -1,12 +1,17 @@
-# Error Log Overview
+# Error Logging
 
-Logging is not activated by default, there're two places to check for errors: **server side** and **client side**.
-PHP errors are generally on server side, js error are generally on client side.
+[← Back to Development Index](Development-Index)
 
-* [Error Log on Client side](#error-log-on-client-side)
-* [Error Log on Server side](#error-log-on-server-side)
-  * [Application error log, db error log, etc](#application-error-log)
-  * [WebServer error log, php errors, etc](#webserver-error-log)
+---
+
+Logging is not activated by default. There are two places to check for errors: **server side** and **client side**.
+
+## Table of Contents
+
+- [Client Side Error Log](#error-log-on-client-side)
+- [Server Side Error Log](#error-log-on-server-side)
+  - [Application Error Log](#application-error-log)
+  - [Web Server Error Log](#webserver-error-log)
 
 ## Error Log on Client side
 

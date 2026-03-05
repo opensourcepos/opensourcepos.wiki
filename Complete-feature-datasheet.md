@@ -40,8 +40,8 @@ A quick overview of those modules can be found at the [Getting Started Usage](Ge
    * Employee access Login 
    * Multiuser module permission control
    * reCAPTCHA option to protect login page from brute force attacks
-   * [Multi-language](OSPOS-DEVEL-Adding-translations#translation-status)
-   * [User interface Internalization](OSPOS-DEVEL-Adding-translations#translation-status)
+   * [Multi-language](Developer-Translations#translation-status)
+   * [User interface Internalization](Developer-Translations#translation-status)
    * Selectable Boostrap (Bootswatch) based UI theme
 * Employees
    * Employees Manage

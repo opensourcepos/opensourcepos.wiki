@@ -1,6 +1,6 @@
-# OSPOS Development Index
+# Development Index
 
-[← Back to Home](Home) | [Installation](Getting-Started-installations) | [Error Logging](OSPOS-DEVEL-for-Error-Logging-in-OSPOS)
+[← Back to Home](Home) | [Installation](Getting-Started-installations) | [Error Logging](Error-Logging)
 
 ---
 
@@ -170,7 +170,7 @@ mysql -u root -p ospos < app/Database/database.sql
 php spark serve
 ```
 
-For detailed setup instructions, see [Development Environment](OSPOS-Environment-Development).
+For detailed setup instructions, see [Development Environment](Development-Environment).
 
 ---
 
@@ -277,8 +277,8 @@ Detailed documentation for specific features:
 
 ## See Also
 
-- [Development Environment Setup](OSPOS-Environment-Development)
-- [Error Logging in OSPOS](OSPOS-DEVEL-for-Error-Logging-in-OSPOS)
+- [Development Environment Setup](Development-Environment)
+- [Error Logging in OSPOS](Error-Logging)
 - [Adding Translations](Adding-translations)
 - [Minimum Server Requirements](Minimum-Server-Requirements)
 - [Getting Started - Installation](Getting-Started-installations)

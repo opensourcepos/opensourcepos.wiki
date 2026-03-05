@@ -1,10 +1,17 @@
-# Setting Up OSPOS
+# Ubuntu 24.04/22.04 LTS or Linux Mint Installation
 
-**Note:** OSPOS requires PHP 8.1 to 8.4. PHP 7.4 and below is NOT supported.
+[← Back to Installation Guides](Getting-Started-installations)
 
-Start with a fresh and clean install of either Linux Mint 21.3, Ubuntu 24.04 LTS, or Ubuntu 22.04.4 LTS.
+---
 
-Install the LAMP stack with the following commands in the terminal window:
+**Note:** PHP 8.1 to 8.4 is required. PHP 7.4 and below is NOT supported.
+
+Start with a fresh and clean install of either:
+- Linux Mint 21.3
+- Ubuntu 24.04 LTS
+- Ubuntu 22.04 LTS
+
+## Install LAMP Stack
 
 `sudo add-apt-repository ppa:ondrej/php`
 

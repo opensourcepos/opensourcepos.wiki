@@ -1,6 +1,5 @@
 # Quick start:
 
-
  * [A. How to use](Getting-Started-usage)
  * [B. Quick Demo on-line](https://demo.opensourcepos.org/)
 
@@ -29,34 +28,36 @@
 
 # Developer Docs
 
-   * [Technicals](OSPOS-development-index#tech-installation)
-   * [Architecture](OSPOS-development-index#tech-architecture)
-   * [Developer guide](OSPOS-development-index#development-code-tips-and-help)
-   * [Enable error logging](https://github.com/opensourcepos/opensourcepos/wiki/OSPOS-DEVEL-for-Error-Logging-in-OSPOS)
+   * [Technicals](Development-Index#server-requirements)
+   * [Architecture](Development-Index#architecture)
+   * [Developer guide](Development-Index#development-tips)
+   * [Enable error logging](Error-Logging)
    * Specifications:
-     * [Localisation](https://github.com/opensourcepos/opensourcepos/wiki/Localisation-support)
-     * [Menu and Permissions](https://github.com/opensourcepos/opensourcepos/wiki/Menu-and-Permissions)
-     * [Sales](https://github.com/opensourcepos/opensourcepos/wiki/Sales)
-     * [Payments](https://github.com/opensourcepos/opensourcepos/wiki/Payment-Processing)
-     * [Alternate Currency Sales](https://github.com/opensourcepos/opensourcepos/wiki/Alternate-Currency-Receipts-and-Invoices)
-     * [Taxes](https://github.com/opensourcepos/opensourcepos/wiki/Taxes)
-     * [Work Orders](https://github.com/opensourcepos/opensourcepos/wiki/Work-Orders)
-     * [Items](https://github.com/opensourcepos/opensourcepos/wiki/Items)
-     * [Item Kits](https://github.com/opensourcepos/opensourcepos/wiki/Item-Kits)
-     * [Purchasing](https://github.com/opensourcepos/opensourcepos/wiki/Purchasing)
+     * [Localisation](Localisation-support)
+     * [Menu and Permissions](Menu-and-Permissions)
+     * [Sales](Sales)
+     * [Payments](Payment-Processing)
+     * [Alternate Currency Sales](Alternate-Currency-Receipts-and-Invoices)
+     * [Taxes](Taxes)
+     * [Work Orders](Work-Orders)
+     * [Items](Items)
+     * [Item Kits](Item-Kits)
+     * [Purchasing](Purchasing)
 
 ***
 
 # Installation Extra Guides
 
-  * [Local Deployment using LEMP](https://github.com/opensourcepos/opensourcepos/wiki/Local-Deployment-using-LEMP)
-  * [Local Deployment using MAMP for Windows](https://github.com/opensourcepos/opensourcepos/wiki/Local-Deployment-using-MAMP-for-Windows)
-  * [Local Deployment using Xampp](https://github.com/opensourcepos/opensourcepos/wiki/OSPOS-using-Xampp-(recommended-for-testing-or-local-use-only).)
-  * [Deployment of OSPOS with LEMP on Raspberry Pi 3 Model B](https://github.com/opensourcepos/opensourcepos/wiki/OSPOS-EXTRAS-Deployment-of-OSPOS-with-LEMP-on-Raspberry-Pi-3-Model-B)
-  * [Installing on Raspberry PI Orange PI (Headless OSPOS)](https://github.com/opensourcepos/opensourcepos/wiki/Installing-on-Raspberry-PI---Orange-PI-(Headless-OSPOS))
-  * [Local Deployment using Ubuntu 20.04.4 LTS](https://github.com/opensourcepos/opensourcepos/wiki/Ubuntu-20.04.4-LTS-Install)
-  * [OSPOS with Postfix and Gmail SMTP Server](https://github.com/opensourcepos/opensourcepos/wiki/Setting-Up-OSPOS-with-Postfix-and-Gmail-SMTP-Server)
-  * [Local Deployment using Ubuntu 24.04 LTS or Linux Mint 21.3](https://github.com/opensourcepos/opensourcepos/wiki/Ubuntu-24.04-LTS,-22.04-LTS,-or-Linux-Mint-21.3-Cinnamon-Installation)
-  * [Upgrading to MySQL 8.x](https://github.com/opensourcepos/opensourcepos/wiki/Upgrading-to-MySQL-8.x)
+  * [Local Deployment using LEMP](Local-Deployment-using-LEMP)
+  * [Local Deployment using MAMP for Windows](Local-Deployment-using-MAMP-for-Windows)
+  * [Local Deployment using XAMPP](XAMPP-Installation)
+  * [Deployment on Raspberry Pi 3 Model B](Raspberry-Pi-3-LEMP-Deployment)
+  * [Installing on Raspberry Pi / Orange Pi (Headless)](Raspberry-Pi-Headless-Installation)
+  * [Local Deployment using Ubuntu 20.04 LTS](Ubuntu-20.04-Installation)
+  * [Postfix and Gmail SMTP Server](Setting-Up-OSPOS-with-Postfix-and-Gmail-SMTP-Server)
+  * [Local Deployment using Ubuntu 24.04 LTS or Linux Mint](Ubuntu-24.04-22.04-Installation)
+  * [Upgrading to MySQL 8.x](Upgrading-to-MySQL-8.x)
 
 ***
+
+_If you like the project, consider [buying us a coffee](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=MUN6AEG7NY6H8)._

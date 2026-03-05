@@ -36,9 +36,9 @@ See the [Complete Feature Datasheet](Complete-feature-datasheet) for more inform
 
 | Topic | Description |
 |-------|-------------|
-| [OSPOS Development Index](OSPOS-development-index) | Technical documentation index |
-| [Development Environment](OSPOS-Environment-Development) | Set up development environment |
-| [Error Logging](OSPOS-DEVEL-for-Error-Logging-in-OSPOS) | Debug and logging |
+| [Development Index](Development-Index) | Technical documentation index |
+| [Development Environment](Development-Environment) | Set up development environment |
+| [Error Logging](Error-Logging) | Debug and logging |
 | [Adding Translations](Adding-translations) | Help translate OSPOS |
 | [Localisation Support](Localisation-support) | Language configuration |
 
@@ -49,8 +49,8 @@ See the [Complete Feature Datasheet](Complete-feature-datasheet) for more inform
 | [Docker Install](Getting-Started-installations#local-docker-install) | Docker (recommended) |
 | [Local LAMP Install](Getting-Started-installations#local-deploy-install-for-unixlinux-environments) | Linux/Mac |
 | [LEMP (Nginx)](Local-Deployment-using-LEMP) | Linux/Nginx |
-| [XAMPP](OSPOS-using-Xampp-(recommended-for-testing-or-local-use-only).) | Windows/Mac (testing only) |
-| [Raspberry Pi](Installing-on-Raspberry-PI---Orange-PI-(Headless-OSPOS)) | Raspberry Pi |
+| [XAMPP](XAMPP-Installation) | Windows/Mac (testing only) |
+| [Raspberry Pi](Raspberry-Pi-Headless-Installation) | Raspberry Pi |
 
 ## Support
 

@@ -43,7 +43,7 @@ The following PHP extensions must be installed and enabled:
 |------------|--------|
 | Apache | 2.4+ (officially supported) |
 | Nginx | Works fine (see [LEMP deployment guide](Local-Deployment-using-LEMP)) |
-| IIS | May work (see [IIS deployment guide](OSPOS-deployment-using-IIS-instead-of-apache.)) |
+| IIS | May work (see [IIS deployment guide](IIS-Deployment)) |
 | Lighttpd | May work (community supported) |
 
 ## Hardware Requirements
@@ -75,7 +75,7 @@ The following PHP extensions must be installed and enabled:
 ## See Also
 
 - [Getting Started - Installation](Getting-Started-installations)
-- [OSPOS Development Index](OSPOS-development-index)
+- [Development Index](Development-Index)
 - [Docker Installation](INSTALL.md#local-install-using-docker)
 
 ---
