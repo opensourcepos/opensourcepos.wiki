@@ -1,24 +1,22 @@
-The translation process are made by two ways. In normal way translations are made in a web interface, an later this interface API integrates to github.
+The translation process is made by two ways. In normal way translations are made in a web interface, and later this interface API integrates to github.
 
-1. New strings must be added manually to each file in `language` directory and then the interface will sync those new strings.
-2. Already untranslated string are not added manually to the files in language directory, must be made in the interface.
+1. New strings must be added manually to each file in `app/Language` directory and then the interface will sync those new strings.
+2. Already untranslated strings are not added manually to the files in language directory, must be made in the interface.
 
-That interface its named [Weblate (http://weblate.jpeelaer.net)](http://weblate.jpeelaer.net) and sign up to help translating this fine application. After registering you can subscribe to different languages and you will be notified once a new translation is added.
+That interface is named [Weblate](https://translate.opensourcepos.org) - sign up to help translating this fine application. After registering you can subscribe to different languages and you will be notified once a new translation is added.
 
-[![Translation status](http://weblate.jpeelaer.net/widgets/ospos/-/svg-badge.svg)](http://weblate.jpeelaer.net/engage/ospos/?utm_source=widget)
+[![Translation status](https://translate.opensourcepos.org/widgets/opensourcepos/-/svg-badge.svg)](https://translate.opensourcepos.org/engage/opensourcepos/?utm_source=widget)
 
 ## Translation status
 
 * [DOCS USERS Getting Started usage](DOCS-USERS-Getting-Started-usage)
 * [OSPOS Complete feature list](OSPOS-complete-feature-datasheet#complete-list-of-features)
 
-[![Translation status](http://weblate.jpeelaer.net/widgets/ospos/-/multi-green.svg)](http://weblate.jpeelaer.net/engage/ospos/?utm_source=widget)
+[![Translation status](https://translate.opensourcepos.org/widgets/opensourcepos/-/multi-green.svg)](https://translate.opensourcepos.org/engage/opensourcepos/?utm_source=widget)
 
 # Translations Guideline
 
 See also [OSPOS development index: translation section](OSPOS-development-index#always-use-translations-event-hardcoded-strings)
-
-**WIP**
 
 While not all guidelines will apply straight to all languages, we'd like to propose a few "Translation Guidelines" to be used and recommended for all translations:
 
@@ -28,13 +26,13 @@ While not all guidelines will apply straight to all languages, we'd like to prop
 - Use a consistent success/failure message format.  Currently, I see "The {field} was successfully updated" and in other places "{field} update successful", but I think we should stick to "{field} update successful" and {field} update failed" style messages.  There are three major reasons for this: Succinct translations, consistency and it allows us to remove dozens of translated lines because we only need one translated line for "update successful" and "update failed"  or "is a required field." and in the code we can call the field name and either update successful or failed.  Of course there will be exceptions where we want to add more information, and for those we can have a separate translation line.
 - Gift Card(s) in the translation should be two words.  In the code it is one word, but English and most other languages it is two words.
 
-# Translation in the "old way" (pre 3.0.0)
+# Manual Translation
 
-In order to add a translation below steps should be followed (German is an example in this case):
+**Note:** The preferred method is to use Weblate at https://translate.opensourcepos.org for translations.
 
-- Edit the CSV files in the `translations/` folder by adding a column for German at the end and a new translation on each row
-- The language identifier must be one from `application/language/Language code definition` (be careful to do not simply select de because as far as we are aware, for instance, German from Germany is not fine with Germans from Switzerland and viceversa)
-- Once you are done with all the files in /translations, run `php generate_languages.php` from the root of the project in a command line prompt which will create a de or de-xx dir in /application/language/
-- Edit `application/views/configs/locale_config.php` and add German to `form_dropdown('language', something like 'de' => 'German', or 'de-DE' => 'German (Germany)'`
-- Go to Store Config and Locale tab and select German
-- Make a pull request based on the latest master. This pull request should contain the modified CSV files, the generated PHP language files and the updated locale_config.php.
+In order to add a translation manually, the below steps should be followed (German is an example in this case):
+
+- Edit the language files in the `app/Language/` directory, creating a new subdirectory for your language code (e.g., `app/Language/de/` for German)
+- The language identifier must follow the standard locale codes (e.g., `de`, `de-DE`, `de-AT`, `de-CH`). Be careful to not simply select `de` because German from Germany is different from German in Switzerland
+- Make a pull request based on the latest master. This pull request should contain the generated PHP language files
+- Go to Store Config and Locale tab and select your language

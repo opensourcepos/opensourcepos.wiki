@@ -1,4 +1,6 @@
-**Default Linux, Nginx, MariaDB, PHP7.3 & Adminer stack on Raspbian Buster.**
+**NOTE: This guide uses outdated PHP versions. OSPOS requires PHP 8.1 to 8.4. Please adapt the PHP version numbers accordingly.**
+
+**Default Linux, Nginx, MariaDB, PHP 8.1+ & Adminer stack on Raspberry Pi.**
 
 # 1. Updating Software Packages
 
@@ -59,21 +61,21 @@ Now, you will be prompted to add a password for 'root', Enter 'Y' and set passwo
 For the next few questions, just hit Enter until the process finishes.
 
 
-# 4. Installing PHP7.3 on Debian 10
+# 4. Installing PHP on Raspberry Pi
 
-PHP 7.3 has noticeably better performance than prevoius versions, as far better performance than PHP 5. Get the required PHP extensions by typing:
+PHP 8.1+ is required for OSPOS. Get the required PHP extensions by typing:
 
-`sudo apt install php7.3 php7.3-fpm php7.3-mysql php-common php7.3-cli php7.3-common php7.3-json php7.3-opcache php7.3-readline`
+`sudo apt install php php-fpm php-mysql php-common php-cli php-json php-opcache php-readline`
 
 Also, get the following PHP modules:
 
-`sudo apt-get php7.3-bcmath php7.3-intl php7.3-gd php7.3-mbstring php7.3-curl php7.0-mcrypt`
+`sudo apt-get install php-bcmath php-intl php-gd php-mbstring php-curl`
 
 Run the following commands to enable PHP at startup and start PHP:
 
-`sudo systemctl enable php7.3-fpm`
+`sudo systemctl enable php8.1-fpm`
 
-`sudo systemctl start php7.3-fpm`
+`sudo systemctl start php8.1-fpm`
 
 To verify your installation you can check your PHP version by typing:
 
@@ -119,7 +121,7 @@ server {
 			fastcgi_param  REQUEST_METHOD   $request_method;
 			fastcgi_param  CONTENT_TYPE     $content_type;
 			fastcgi_param  CONTENT_LENGTH   $content_length;
-			fastcgi_pass unix:/var/run/php/php7.3-fpm.sock;
+			fastcgi_pass unix:/var/run/php/php-fpm.sock;
 		}
 	}
 ```

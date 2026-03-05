@@ -1,74 +1,58 @@
-**If you are using WAMP follow the MAMP setup for the icu files.**
+**NOTE: This guide is for local testing only. For production use, a proper LAMP/LEMP stack is recommended.**
 
-Currently Php 7 is working.
-Download and Install Xampps currrent version for 3.1.0 or an earlier version of Xampp for 3.0.2. OSPOS is working great on Windows 10.
-https://www.apachefriends.org/download.html
+**OSPOS requires PHP 8.1 or higher. Make sure your XAMPP version includes PHP 8.1+.**
 
-Launch the Control Panel.
+## Installation Steps
 
-Start Apache and Mysql.
+1. Download and install XAMPP with PHP 8.1+ from https://www.apachefriends.org/download.html
 
-From Apache select Config.
+2. Launch the XAMPP Control Panel and start Apache and MySQL.
 
-Edit the Php.ini file to uncomment the following extensions as needed. The extensions are about halfway down.
+3. From Apache select Config and edit the Php.ini file to enable the following extensions:
+   
+   - `extension=gd` - for image processing
+   - `extension=intl` - for internationalization
+   - `extension=bcmath` - for arbitrary precision math
+   - `extension=mbstring` - for multibyte strings
+   - `extension=curl` - for HTTP requests
+   - `extension=xml` - for XML processing
+   - `extension=mysqli` - for MySQL database connections
 
-bcmath already appears to be enabled in this version of Xampp.
+4. Download the latest OSPOS release from https://github.com/opensourcepos/opensourcepos/releases
 
-extension=php_gd2.dll, This is already enabled.
+5. If using Windows, right-click the downloaded zip file, select Properties, and click Unblock if the button is present. Then extract the file.
 
-extension=php_intl.dll, Was not enabled.
+6. Place the extracted folder into the `htdocs` directory.
 
-extension=php_sockets.dll. Was not enabled.
+7. In XAMPP Control Panel go to MySQL - Admin to open phpMyAdmin.
 
-**In the latest version of php 7.4.6 extensions names are changed in Php.ini file to.**
+8. Create a new database named `ospos` (or your preferred name).
 
-extension=gd2 This may already be enabled.
+9. Select the database, go to Import, and browse to locate `app/Database/database.sql` in the OSPOS directory. Select it for import.
 
-extension=intl Was not enabled.
+10. Configure the database connection by copying `.env.example` to `.env` and editing the following lines:
+    
+    ```
+    database.default.hostname = 'localhost'
+    database.default.database = 'ospos'
+    database.default.username = 'root'
+    database.default.password = ''    # default XAMPP has no password
+    ```
 
-extension=sockets Was not enabled.
+11. Set proper permissions on the `writable` directory. On Windows, this is usually not required.
 
-NOTE: If it doesn't work please read [issue 1607](https://github.com/opensourcepos/opensourcepos/issues/1607) for a detailed list of extensions.
+12. Go to `http://localhost/opensourcepos/public` (replace `opensourcepos` with your folder name) to see the login screen.
 
-Now Apache should be ready to go.
+13. Default credentials:
+    - Username: `admin`
+    - Password: `pointofsale`
 
-**Download and extract either Stable or Unstable from the Readme page.**
+## Troubleshooting
 
-**If you are using Windows right click on the downloaded zip file.**
+- If you get a "system folder missing" error, make sure you downloaded a release build, not the source code. Or run `npm install` and build the project.
+- If extensions aren't loading, restart Apache after modifying php.ini.
+- For detailed extension requirements, see [issue 1607](https://github.com/opensourcepos/opensourcepos/issues/1607).
 
-**Select properties and Select the Unblock button if it is there. Then extract the file.**
+## WAMP Users
 
-**Place the extracted file into the htdocs directory.**
-
-In Xampp Control Panel go to Mysql - Admin.
-
-Create a new database. Name it ospos or whatever you want.
-
-Now select the database and go to import.
-
-Select browse and go to the opensourcepos directory and locate the database directory.
-
-Select database.sql for the import if this is a new install.
-
-Select 2.4_3.0.sql for the import if this is an updated install.
-
-After the database has completed installing go back to the ospos dir and go to ospos/application/config. 
-
-Rename database.php.tmpl to database.php.
-
-Open database.php and change the following lines as needed.  
-
-'username' => '', default name is root for mysql.  
-'password' => '', default no password for mysql or change if you created a mysql password.  
-'database' => '', change this to your new database name.    
-Edit and save.
-
-**Restart the Apache server after you have made any changes.**
-
-Now you should be able to go to localhost/what ever name you chose to use/public and see the login screen.  
-
-_In 3.1.0 or higher if you have not enabled all the necessary extensions it will give you a warning on the Login screen._
-
-Default user - admin  
-Default password - pointofsale.  
-Play around and get familiar with OSPOS.
+If you are using WAMP instead of XAMPP, follow similar steps but ensure the ICU extension files are copied to the correct locations for intl support.

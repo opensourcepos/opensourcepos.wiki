@@ -1,5 +1,5 @@
 OSPOS is an open source application as evolution of [PHP Point Of Sale](https://github.com/daN4cat/PHP-Point-Of-Sale), when it used to be Open Source before it became a commercial application. Since that time the two applications diverged **OSPOS evolved in a robust application thanks to active contributors**, that small shops can use. [![GitHub version](https://badge.fury.io/gh/jekkos%2Fopensourcepos.svg)](https://badge.fury.io/gh/jekkos%2Fopensourcepos)
-[![Translation status](http://weblate.jpeelaer.net/widgets/ospos/-/svg-badge.svg)](http://weblate.jpeelaer.net/engage/ospos/?utm_source=widget)
+[![Translation status](https://translate.opensourcepos.org/widgets/opensourcepos/-/svg-badge.svg)](https://translate.opensourcepos.org/engage/opensourcepos/?utm_source=widget)
 
 The overall of how to contribute are primary [creating issues](https://github.com/opensourcepos/opensourcepos/issues/new), sharing ideas in the [issue creation](https://github.com/opensourcepos/opensourcepos/issues/new)/[commenting](https://github.com/opensourcepos/opensourcepos/issues) or reporting bugs, **for code contributions, please read this** wiki page or for **impatient go to [Workflow Contributions (click here)](#workflow-contributions) section** directly
 
@@ -41,12 +41,22 @@ OSPOS is a web applications software, **two parts, a client rendering side and a
 
 **The hardware where the PHP part will run**, could be any OS that runs php, mysql and the webserver. Inclusively can run on Android or RasberryPi hardware. After read this can go to ([wiki page install (click)](DOCS-USERS-Getting-Started-installations)) of if plans to developt, continue reading ...
 
-|name       | software/hardware  | minimal version | recomended | observations                          |
-|---------- | ------------- | --------------- | ---------- | -------------------------------------- |
-|webserver  | Apache2  | 2.2.12   | 2.4 | Only apache2 are officially supported  |
-|database   | MySQL or MariaDB | 5.5 | 5.6 / 10.0.1 | Only MySQL related DBMS are compatible such Percona Server also works |
-|websoftware  | PHP  | 7.2  | 7.4 | Need mycrypt/openssl, curl and mysql modules actived.  |
-|Machine    | PC/MAC/RasberryPi/Daruma | year of 2010    | year of 2012 | Recent hardware with enough RAM and fast storage  |
+|name         | software/hardware       | minimal version | recommended  | observations                                                                 |
+|------------ | ----------------------- | --------------- | ------------ | ---------------------------------------------------------------------------- |
+|webserver    | Apache2                 | 2.4             | 2.4          | Apache 2.4+ officially supported. Nginx also works (see LEMP wiki page)      |
+|database     | MySQL or MariaDB        | 5.7 / 10.x      | 8.0 / 10.5+  | MySQL 5.7+ or MariaDB 10.x+ supported. Percona Server also compatible        |
+|websoftware  | PHP                     | 8.1             | 8.3          | PHP 8.1-8.4 supported. PHP ≤7.4 NOT supported. Required extensions below.    |
+|Machine      | PC/Mac/RaspberryPi      | 64-bit capable  | modern       | Recent hardware with enough RAM and fast storage recommended                 |
+
+### Required PHP Extensions
+- `php-json` - JSON data handling
+- `php-gd` - Image processing
+- `php-bcmath` - Arbitrary precision math
+- `php-intl` - Internationalization support
+- `php-openssl` - SSL/TLS encryption
+- `php-mbstring` - Multibyte string support
+- `php-curl` - HTTP requests
+- `php-xml` - XML processing
 
 Please refers to the [DOCS-USERS-Getting-Started-installations](DOCS-USERS-Getting-Started-installations) wiki page for normal install. For Development install please refers to the [Development Environment page wiki (click here)](OSPOS-Environment-Development) and then when ready go back here.
 
@@ -62,26 +72,26 @@ This software is about using **MySQL DBMS as database** and **Apache2** as a web
   * [Invoking functions and making links dialogs](#how-to-invokes-that-function-with-anchor-as-a-modal-dialog-and-what-will-have-it)
   * [Translations and laguajes](#always-use-translations-event-hardcoded-strings)
 
-OSPOS is a project **based on CodeIgniter**, so a good starting point to understand the architecture of the software is to read a [Codeigniter tutorial (https://www.codeigniter.com/user_guide/tutorial/)](https://www.codeigniter.com/user_guide/tutorial/static_pages.html).
+OSPOS is a project **based on CodeIgniter 4**, so a good starting point to understand the architecture of the software is to read a [CodeIgniter 4 tutorial](https://codeigniter4.github.io/userguide4/tutorial/index.html).
 
-Among `Codeigniter`, also has usage of some other web software technologies such like `JQuery` and `Bootstrap`, 
+Among `CodeIgniter 4`, also has usage of some other web software technologies such like `JQuery` and `Bootstrap`, 
 please read the section [2 - How to start develop](#2---how-to-start-development) of this page wiki to learn how to start the development environment. But first we will discuss the architecture workflow.
 
 ### 1 - Architecture workflow
 
-The code makes use of the architecture pattern called `Model-View-Controller` (MVC) which is managed by the `Codeigniter` 
-framework, which we will call CI for short from here. It's important that you get accustomed to the directory names 
-like `controllers`, `models`, `views` and what they are about.
+The code makes use of the architecture pattern called `Model-View-Controller` (MVC) which is managed by the `CodeIgniter 4` 
+framework, which we will call CI4 for short from here. It's important that you get accustomed to the directory names 
+like `Controllers`, `Models`, `Views` and what they are about.
 
-Take a read of [CI workflow MVC](https://www.codeigniter.com/userguide3/overview/appflow.html) at https://www.codeigniter.com/user_guide/general/controllers.html#what-is-a-controller. `CodeIgniter` uses a routing table that maps an URL to a method in a controller and a view.
+Take a read of [CodeIgniter 4 documentation](https://codeigniter4.github.io/userguide4/) to understand how controllers, models and views work together. `CodeIgniter 4` uses a routing table that maps an URL to a method in a controller and a view.
 
 Some small modifications were done that sit on top of the default routing logic
 
 * autoload the models
-* execute any hooks, 
+* execute any filters, 
 * load class and/or controllers. 
 
-This means that first load config model and later the hooks that tracks and checks session and routing so the configuration instance are available for all the environment.
+This means that first load config model and later the filters that tracks and checks session and routing so the configuration instance are available for all the environment.
 
 **About models**
 
@@ -89,22 +99,22 @@ All the models are loaded automatically. The load order is described in the auto
 
 **About controllers**
 
-After reading [controllers in CI](https://www.codeigniter.com/user_guide/general/controllers.html#what-is-a-controller) 
+After reading [controllers in CodeIgniter 4](https://codeigniter4.github.io/userguide4/incoming/controllers.html) 
 there's two important controllers in OSPOS mvc:
 
-* the Secure_controller checks the employee/session and defines methods to implements in others controllers
-* the Login controller that by using callback perform username so then password check to log in to application
+* the `BaseController` checks the employee/session and defines methods to implement in other controllers
+* the `Login` controller that by using callback performs username so then password check to log in to application
 
-Each controller has it's own view directory.
+Each controller has its own view directory.
 
-**About hooks**
+**About filters**
 
-So in fact, after reading [hooks in CI](https://www.codeigniter.com/userguide3/general/hooks.html), 
-there are four hooks in the OSPOS:
+So in fact, after reading [filters in CodeIgniter 4](https://codeigniter4.github.io/userguide4/incoming/filters.html), 
+there are filters in the OSPOS:
 
-* a load config hook so the configuration settings are available to developer as CI config array part
-* a db logging facility, if enabled from config file, will log all the sql querys.
-* a env dot file, from application config, if foud a `.env` filename for docker installation devel.
+* a load config filter so the configuration settings are available to developer as CI config array part
+* a db logging facility, if enabled from config file, will log all the sql queries.
+* a env dot file, from application config, if found a `.env` filename for docker installation devel.
 
 ### 2 - How to start Development
 
@@ -112,12 +122,12 @@ In order to start to develop first must understand how to use a git workflow, th
 
 So then you will need:
 
-1. Install `git`, `npm`, `bower`, `composer`, `apache`, `mysql`, `php` and a web browser with good debugging tools.
+1. Install `git`, `npm`, `composer`, `apache`, `mysql`, `php` and a web browser with good debugging tools.
 2. Understand the web client-server concepts of `request` and `response`
-3. Understand the `Codeigniter` applications framework at https://www.codeigniter.com/user_guide
+3. Understand the `CodeIgniter 4` applications framework at https://codeigniter4.github.io/userguide4/
 4. Clone the repository 
 5. Read the [Development Environment documentation](OSPOS-Environment-Development).
-6. Start coding with the [Development coding tips and help](#development code tips and help)
+6. Start coding with the [Development coding tips and help](#development-code-tips-and-help)
 7. To debug errors, please read [OSPOS DEVEL: Error Logging How to](OSPOS-DEVEL-for-Error-Logging-in-OSPOS)
 
 IF you don want to do that can try a local installation deploy and sync with git only the changes.
@@ -163,37 +173,37 @@ Remember that if you made all the changes in the master branch of your repositor
 
 ### Code and API Documentation
 
-OSPOS tries to follow the in code documentation generated automatically by ApiGen (see https://github.com/ApiGen/ApiGen) according to PSR-2 code formatting standards. Code documentation can be read pointing the browser to `opensourcepos/docs/index.html` if was generated in your local repo (however it's suggested to remove that dir in a production environment).
+OSPOS generates code documentation automatically using PHPDoc. Code documentation can be generated in your local repo if needed.
 
-Read here how to enable that in your repo: https://help.github.com/articles/configuring-a-publishing-source-for-github-pages/ApiGen is also part of grunt script so we should have fresh code documentation every time we run grunt script.
+Read the [CodeIgniter 4 user guide](https://codeigniter4.github.io/userguide4/) for framework documentation. The project follows PSR-12 code formatting standards.
 
-### About the Secure Controller and Controllers
+### About the BaseController and Controllers
 
-The `Secure_Controller` loads the `Employee` model, verify the login in in database and not in session object.
+The `BaseController` loads the `Employee` model, verifies the login in database and not in session object.
 
-All the controller/calls to modules has preloaded and extends from `Secure_Controller` so 
-after that the module access are checked and each module represents a controller. For more info about controllers API check code documentation at https://dan4cat.github.io/opensourcepos/
+All the controller/calls to modules have preloaded and extend from `BaseController` so 
+after that the module access are checked and each module represents a controller. For more info about controllers API check code documentation.
 
 ### Get information about current user: the employee
 
-The `Secure_Controller` loads the `Employee` model and all the controller/calls to modules has preloaded that, 
-so to get info from current user (a employee loged in) are so simple as:
+The `BaseController` loads the `Employee` model and all the controller/calls to modules have preloaded that, 
+so to get info from current user (a employee logged in) is as simple as:
 
 `$employee_object = $this->Employee->get_logged_in_employee_info();`
 
-By example to get the current employee id are incorrect take from the session object, 
-the correct way its:
+By example to get the current employee id are incorrect taken from the session object, 
+the correct way is:
 
 `$employee_id = $this->Employee->get_logged_in_employee_info()->person_id;`
 
 To save memory it's recommended:
 
-``` php
+```php
 $employee = $this->Employee->get_logged_in_employee_info();
 $employee_id = $employee->person_id;
 ```
 
-to avoid multiple object call and work in pure ram. For more info check code API at https://dan4cat.github.io/opensourcepos/
+to avoid multiple object call and work in pure ram.
 
 ### Using a predefined loaded object and used in new function
 
@@ -244,21 +254,21 @@ as a dialog, will load as new page.
 ### Always use translations event hardcoded strings
 
 It's important that always used the language translation functions 
-[![Translation status](http://weblate.jpeelaer.net/widgets/ospos/-/svg-badge.svg)](http://weblate.jpeelaer.net/engage/ospos/?utm_source=widget), as example 
-event put "Password" as a tittle, the correct way its: `$this->lang->line('employees_change_password')`
+[![Translation status](https://translate.opensourcepos.org/widgets/opensourcepos/-/svg-badge.svg)](https://translate.opensourcepos.org/engage/opensourcepos/?utm_source=widget), as example 
+event put "Password" as a title, the correct way is: `$this->lang->line('employees_change_password')`
 so the code will look as:
 
 ``` php
 echo anchor('home/change_password/'.$user_info->person_id, $user_info->first_name, array('class' => 'modal-dlg', 'data-btn-submit' => $this->lang->line('employees_save'), 'title' => $this->lang->line('employees_change_password')));
 ```
 
-1. That `employees_change_password` and `employees_save` strings are defined in a php array named `lang` (that's why -> lang access), 
-of the file in `application/language` directory, the file will be named always `<controllername>_lang.php` 
-in this case its: `employees_lang.php`.
-2. Each file are inside a directory with the language code , as example for Spanish the directory its `es` 
-so the file are in `application/language/es/employees_lang.php` and the string ARE part of the lang array.
-3. So in conclusion you must use the lang strings defined here for each frontend message string to the user. 
-Of course only predefined strings, pleas follow this document to lear about manage lang strings.
+That `employees_change_password` and `employees_save` strings are defined in a php array named `lang` (that's why -> lang access), 
+of the file in `app/Language` directory, the file will be named always `<controllername>.php` 
+in this case its: `app/Language/en/Employees.php`.
+Each file is inside a directory with the language code, as example for Spanish the directory is `es` 
+so the file is in `app/Language/es/Employees.php` and the strings ARE part of the lang array.
+So in conclusion you must use the lang strings defined here for each frontend message string to the user. 
+Of course only predefined strings, please follow this document to learn about managing lang strings.
 
 # See also
 

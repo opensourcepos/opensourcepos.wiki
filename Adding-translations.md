@@ -2,6 +2,8 @@
 
 Find our [Weblate website here](https://translate.opensourcepos.org) and sign up to help translating this fine application. After registering you can subscribe to different languages and you will be notified once a new translation is added.
 
+[![Translation status](https://translate.opensourcepos.org/widgets/opensourcepos/-/multi-green.svg)](https://translate.opensourcepos.org/engage/opensourcepos/?utm_source=widget)
+
 # Translations Guideline
 
 While not all guidelines will apply straight to all languages, we'd like to propose a few "Translation Guidelines" to be used and recommended for all translations:
@@ -14,11 +16,11 @@ While not all guidelines will apply straight to all languages, we'd like to prop
 
 # Translation in the "old way"
 
-In order to add a translation below steps should be followed (German is an example in this case):
+**Note:** The preferred method is to use Weblate at https://translate.opensourcepos.org for translations. The manual method below is kept for reference.
 
-- Edit the CSV files in the `translations/` folder by adding a column for German at the end and a new translation on each row
-- The language identifier must be one from `application/language/Language code definition` (be careful to do not simply select de because as far as we are aware, for instance, German from Germany is not fine with Germans from Switzerland and viceversa)
-- Once you are done with all the files in /translations, run `php generate_languages.php` from the root of the project in a command line prompt which will create a de or de-xx dir in /application/language/
-- Edit `application/views/configs/locale_config.php` and add German to `form_dropdown('language', something like 'de' => 'German', or 'de-DE' => 'German (Germany)'`
-- Go to Store Config and Locale tab and select German
-- Make a pull request based on the latest master. This pull request should contain the modified CSV files, the generated PHP language files and the updated locale_config.php.
+In order to add a translation manually, the below steps should be followed (German is an example in this case):
+
+- Edit the language files in the `app/Language/` directory, creating a new subdirectory for your language code (e.g., `app/Language/de/` for German)
+- The language identifier must follow the standard locale codes (e.g., `de`, `de-DE`, `de-AT`, `de-CH`). Be careful to not simply select `de` because German from Germany is different from German in Switzerland
+- Make a pull request based on the latest master. This pull request should contain the generated PHP language files
+- Go to Store Config and Locale tab and select your language

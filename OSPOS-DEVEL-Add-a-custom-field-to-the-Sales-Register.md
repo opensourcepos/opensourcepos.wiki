@@ -7,7 +7,7 @@ Open Sale_lib.php and after line 802 add the following custom field. I added it 
 
 Save your changes.
 
-Next open application/views/sales/register.php.
+Next open app/Views/sales/register.php.
 
 Add the following around line 111.`` <th style="width: 15%;"><?php echo $this->config->item('custom1_name');?></th>.``
 
@@ -19,7 +19,7 @@ Add the following at around lines 150 and 158.
 
 This should give you a custom field before the Item Price.
 
-To add a custom field to Items table. Open application/helpers/table_helper.In newer versions this is called Tabular_helper.
+To add a custom field to Items table. Open app/Helpers/table_helper.php (in newer versions this may be called Tabular_helper.php).
 
 In function get_items_manage_table_headers() add the following `` array('custom1_name' => $CI->config->item('custom1_name')),`` Where you want it to show in the table. Change custom*_name as needed.
 

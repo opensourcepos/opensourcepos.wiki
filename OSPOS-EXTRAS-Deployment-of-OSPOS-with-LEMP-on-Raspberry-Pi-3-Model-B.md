@@ -1,21 +1,16 @@
-**Default Linux, Nginx, MariaDB, PHP7.0 & Adminer stack on Raspbian Jessie.**
+**NOTE: This guide uses outdated PHP versions. OSPOS requires PHP 8.1 to 8.4. Please adapt the PHP version numbers accordingly.**
+
+**Default Linux, Nginx, MariaDB, PHP 8.1+ & Adminer stack on Raspberry Pi.**
 
 # 1. Add New Source Repository 
 
-By default Raspbian Jessie comes with PHP5.6, so you have to add a new repo to use php7. 
-You can use php5.6 but php7 performs far better.
+For modern PHP versions on Raspberry Pi, you may need to add a repository like `ppa:ondrej/php` on Ubuntu-based systems or use your distribution's package manager.
 
 ### Type the following code in your terminal:
 
-`sudo nano /etc/apt/sources.list`
+`sudo apt update && sudo apt upgrade`
 
-### Add this line to the list:
-
-`deb http://mirrordirector.raspbian.org/raspbian/ stretch main contrib non-free rpi`
-
-Save the file by pressing **Ctrl+x, y, Enter**.
-
-# 2. Update Raspbian Jessie
+# 2. Update Raspbian/Ubuntu
 
 `sudo apt-get update`
 
@@ -48,13 +43,13 @@ MariaDB will ask you to set root user's password, provide it and confirm it.
 `sudo systemctl enable mysql`
 
 
-# 5. Install PHP7
+# 5. Install PHP
 
-`sudo apt-get install php7.0-fpm php7.0-mbstring php7.0-mysql php7.0-common php7.0-gd php7.0-cli php7.0-curl php7.0-intl php7.0-bcmath php7.0-mcrypt`
+`sudo apt-get install php-fpm php-mbstring php-mysql php-common php-gd php-cli php-curl php-intl php-bcmath php-xml`
 
-`sudo systemctl start php7.0-fpm`
+`sudo systemctl start php8.1-fpm`
 
-`systemctl status php7.0-fpm`
+`systemctl status php8.1-fpm`
 
 # 6. Create a Default Nginx Server Block File
 
@@ -94,7 +89,7 @@ server {
 			fastcgi_param  REQUEST_METHOD   $request_method;
 			fastcgi_param  CONTENT_TYPE     $content_type;
 			fastcgi_param  CONTENT_LENGTH   $content_length;
-			fastcgi_pass unix:/var/run/php/php7.0-fpm.sock;
+			fastcgi_pass unix:/var/run/php/php-fpm.sock;
 		}
 	}
 ```

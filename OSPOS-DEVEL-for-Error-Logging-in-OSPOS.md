@@ -26,15 +26,17 @@ Here are various components in action, in the first place there's the applicatio
 
 ### Application error log:
 
-It's disabled by default, since 3.1 OSPOS, can be enabled in a directive in `application/config/config.php` named `$config['log_threshold']` that are set to `0` by default, set to `1` to enable info log only, **for reporting and submit issues please set to `4` and attach only relevant part.
+It's disabled by default. In CodeIgniter 4, logging can be configured in `app/Config/App.php` or via the `.env` file. Set the `CI_ENVIRONMENT` variable to `development` for debugging or `production` for production use.
 
-Will default the location of the results logs at `application/logs/`, that can be also customized where logging takes place by the directive `$config['log_path']`
+The log threshold can be configured via the `logger.threshold` setting in `.env` (0 = disabled, up to 9 = all messages). For reporting and submitting issues, please set to `4` or higher and attach only relevant parts.
+
+The default location for log files is `writable/logs/`. Make sure the `writable` directory has proper write permissions for the web server user (e.g., `www-data`).
 
 **IMPORTANT** check directory permission, respect the CI framework or user access must be `www-data`. If this are not correct log files will not be present.
 
 #### Database SQL Logging
 
-**WIP info, do no use , will be corrected** It's disabled by default, since 3.1 OSPOS, can be enabled in a directive in `application/config/config.php` named `$config['db_log_enabled']` that are set to `FALSE` by default, set to TRUE to enable. Will default the location of the results logs in the same log file of application at `application/logs/`.
+Database query logging can be enabled in `app/Config/Database.php` or via the `.env` file. The logs will be written to `writable/logs/` along with application logs.
   
 ### WebServer error log:
 
@@ -57,10 +59,7 @@ CustomLog "${INSTALL_DIR}/logs/access.log" common
 
 If the error is due to something going haywire in the application code then you might need to activate the PHP error log.
 
-There are two aspects to it.  The first is identifying where the log is to be created and the second is establishing what should be written to the log.  OSPOS also provides the option of display errors directly to the user in the Web page but it's good for debugging reason but not a good idea to leave it on for security reason on production deployments. To have the PHP error messages thrown in your page simply change line 56 of index.php as follows.
-```
-define('ENVIRONMENT', isset($_SERVER['CI_ENV']) ? $_SERVER['CI_ENV'] : 'development'); 
-```
+There are two aspects to it. The first is identifying where the log is to be created and the second is establishing what should be written to the log. OSPOS also provides the option of displaying errors directly to the user in the Web page but it's good for debugging reason but not a good idea to leave it on for security reason on production deployments. To have the PHP error messages thrown in your page, set `CI_ENVIRONMENT = development` in your `.env` file.
 
 The PHP configuration file (php.ini) is used to describe the error log. The php.ini file is typically found in the root folder of the PHP installation, however it doesn't have to be located there (as described on page http://php.net/manual/en/configuration.file.php).
 

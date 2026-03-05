@@ -1,4 +1,6 @@
-# Setting Up OSPOS Release 3.3.9
+# Setting Up OSPOS
+
+**Note:** OSPOS requires PHP 8.1 to 8.4. PHP 7.4 and below is NOT supported.
 
 Start with a fresh and clean install of either Linux Mint 21.3, Ubuntu 24.04 LTS, or Ubuntu 22.04.4 LTS.
 
@@ -8,7 +10,7 @@ Install the LAMP stack with the following commands in the terminal window:
 
 `sudo apt update`
 
-`sudo apt-get install -y apache2 mariadb-server php7.4 php7.4-curl php7.4-mysql php7.4-gd php7.4-intl php7.4-bcmath php7.4-mbstring php7.4-xml php7.4-mysqli`
+`sudo apt-get install -y apache2 mariadb-server php php-curl php-mysql php-gd php-intl php-bcmath php-mbstring php-xml php-mysqli`
 
 `sudo a2enmod rewrite`
 
@@ -40,9 +42,9 @@ Create the OSPOS user and database:
 
 `sudo mysql -u root -e "CREATE SCHEMA ospos;CREATE USER 'admin'@'%' IDENTIFIED BY 'pointofsale';GRANT ALL PRIVILEGES ON ospos.* TO 'admin'@'%';FLUSH PRIVILEGES;"`
 
-Download V3.3.9 of OSPOS from the releases section @ https://github.com/opensourcepos/opensourcepos/releases/tag/3.3.9
+Download the latest version of OSPOS from the [releases section](https://github.com/opensourcepos/opensourcepos/releases)
 
-Put the V3.3.9 zip file in your Downloads folder then rename it to **ospos.zip**
+Put the zip file in your Downloads folder then rename it to **ospos.zip**
 
 Unzip all the files from the release zip file to /var/www/html/ folder.
 
@@ -54,7 +56,7 @@ Set file ownership:
 
 Load the database:
 
-`mysql -u admin -ppointofsale -D ospos < /var/www/html/database/database.sql`
+`mysql -u admin -ppointofsale -D ospos < /var/www/html/app/Database/database.sql`
 
 Open your browser and go to http://localhost/public
 
@@ -66,13 +68,15 @@ Login again as before and system should be operational.
 
 Close your browser and secure the web folders:
 
-`sudo chmod 750 /var/www/html/application/logs`
+`sudo chmod 750 /var/www/html/writable/logs`
 
-`sudo chmod 750 /var/www/html/public/uploads`
+`sudo chmod 750 /var/www/html/writable/uploads`
+
+`sudo chmod 750 /var/www/html/writable/cache`
 
 `sudo chmod 750 /var/www/html/public/uploads/item_pics`
 
-`sudo chmod 640 /var/www/html/import_customers.csv`
+`sudo chown -R www-data:www-data /var/www/html/writable`
 
 Proceed to add Postfix if you need email service:
 

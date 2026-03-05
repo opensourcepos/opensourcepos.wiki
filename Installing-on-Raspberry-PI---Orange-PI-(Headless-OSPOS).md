@@ -54,21 +54,23 @@ All installation from root user
 
 > apt install libapache2-mod-php
 
-> a2enmod php7.4
+> a2enmod php8.1
+
+**Note:** Adjust the PHP version (8.1, 8.2, 8.3, or 8.4) based on what's installed on your system. OSPOS requires PHP 8.1+.
 
 > cd /var/www/html
 
 > rm index.html
 
-> wget https://github.com/opensourcepos/opensourcepos/releases/download/3.3.9/opensourcepos.3.3.9.c00ff2.zip
+> wget https://github.com/opensourcepos/opensourcepos/releases/latest/download/opensourcepos.zip
 
-> unzip opensourcepos.3.3.9.c00ff2.zip
+> unzip opensourcepos.zip
 
 
 *this command is one line:
 > mysql -u root -e "CREATE SCHEMA ospos;CREATE USER 'admin'@'%' IDENTIFIED BY 'pointofsale';GRANT ALL PRIVILEGES ON ospos . * TO 'admin'@'%' IDENTIFIED BY 'pointofsale' WITH GRANT OPTION;FLUSH PRIVILEGES;"
 
-> mysql -u admin -ppointofsale -D ospos < /var/www/html/database/database.sql
+> mysql -u admin -ppointofsale -D ospos < /var/www/html/app/Database/database.sql
 
 *5-20 sec wait
 
@@ -98,7 +100,9 @@ change:
 ***
 
 
-> nano /etc/php/7.4/apache2/php.ini
+> nano /etc/php/8.1/apache2/php.ini
+
+**Note:** Adjust the path for your PHP version (8.1, 8.2, 8.3, or 8.4)
 
 *add this lines after [PHP]
 

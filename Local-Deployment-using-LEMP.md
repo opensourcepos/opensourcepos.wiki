@@ -1,5 +1,8 @@
-Default Linux, Nginx, MariaDB, PHP7.0 & Adminer stack on Ubuntu 16.04
-# 1: Update Ubuntu 16.04 LTS
+**NOTE: This guide uses outdated PHP versions. OSPOS requires PHP 8.1 to 8.4. Please adapt the PHP version numbers accordingly.**
+
+Default Linux, Nginx, MariaDB, PHP 8.1+ & Adminer stack on Ubuntu
+
+# 1: Update Ubuntu
 
 `sudo apt-get update`
 
@@ -49,17 +52,17 @@ that means nginx installed and running successfully.
 
  Next just press Enter to answer all the remaining questions. This will remove anonymous user, disable remote root login and remove test database. This step is a basic requirement for MariaDB database security.
 
-# 4: Install PHP7
+# 4: Install PHP
 
-`sudo apt-get install php7.0-fpm php7.0-mbstring php7.0-xml php7.0-mysql php7.0-common php7.0-gd php7.0-json php7.0-cli php7.0-curl php7.0-intl php7.0-bcmath php7.0-mcrypt`
+`sudo apt-get install php-fpm php-mbstring php-xml php-mysql php-common php-gd php-json php-cli php-curl php-intl php-bcmath`
 
-### Now start php7.0-fpm
+### Now start php-fpm
 
-`sudo systemctl start php7.0-fpm`
+`sudo systemctl start php8.1-fpm`
 
-### Check php7 status
+### Check php status
 
-`systemctl status php7.0-fpm`
+`systemctl status php8.1-fpm`
 
 
 # 5: Create a Default Nginx Server Block File
@@ -104,7 +107,7 @@ that means nginx installed and running successfully.
 			fastcgi_param  REQUEST_METHOD   $request_method;
 			fastcgi_param  CONTENT_TYPE     $content_type;
 			fastcgi_param  CONTENT_LENGTH   $content_length;
-			fastcgi_pass unix:/var/run/php/php7.0-fpm.sock;
+			fastcgi_pass unix:/var/run/php/php-fpm.sock;
 		}
 	}
 
