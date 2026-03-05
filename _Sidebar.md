@@ -1,63 +1,112 @@
-# Quick start:
+# Quick Links
 
- * [A. How to use](Getting-Started-usage)
- * [B. Quick Demo on-line](https://demo.opensourcepos.org/)
-
-***
-
-## [Usage docs](Home#documentation)
-
-  * [Getting Started usage](#)
-    * [Configurations](Configuration)
-      * [Printer configuration](Printing)
-      * [Scale configuration](Weighted-Barcodes)
-    * [Employees: the users](Employees)
-      * [User Permissions](Employees#permissions)
-    * [Inventory](Getting-Started-usage#3-inventory)
-      * [Items](Inventory-Items)
-      * [Kits](Inventory-Kits)
-      * [Stocktake](Stocktake)
-    * [Sales](Getting-Started-usage#4-sales)
-      * [Sales Restaurant](Sales-Restaurant)
-      * [Sales Modes](Sales-Modes)
-    * [Expenses](Expenses)
-  * [Hardware support](Supported-hardware-datasheet)
-    * [Printing general info](Printing)
+- [**Home**](Home)
+- [**Demo**](https://demo.opensourcepos.org/)
+- [**Requirements**](Minimum-Server-Requirements)
 
 ***
 
-# Developer Docs
+## Getting Started
 
-   * [Technicals](Development-Index#server-requirements)
-   * [Architecture](Development-Index#architecture)
-   * [Developer guide](Development-Index#development-tips)
-   * [Enable error logging](Error-Logging)
-   * Specifications:
-     * [Localisation](Localisation-support)
-     * [Menu and Permissions](Menu-and-Permissions)
-     * [Sales](Sales)
-     * [Payments](Payment-Processing)
-     * [Alternate Currency Sales](Alternate-Currency-Receipts-and-Invoices)
-     * [Taxes](Taxes)
-     * [Work Orders](Work-Orders)
-     * [Items](Items)
-     * [Item Kits](Item-Kits)
-     * [Purchasing](Purchasing)
+- [Installation Guide](Getting-Started-installations)
+- [Usage Guide](Getting-Started-usage)
+- [Server Requirements](Minimum-Server-Requirements)
+- [Feature List](Complete-feature-datasheet)
+- [Hardware Support](Supported-hardware-datasheet)
 
 ***
 
-# Installation Extra Guides
+## Installation
 
-  * [Local Deployment using LEMP](Local-Deployment-using-LEMP)
-  * [Local Deployment using MAMP for Windows](Local-Deployment-using-MAMP-for-Windows)
-  * [Local Deployment using XAMPP](XAMPP-Installation)
-  * [Deployment on Raspberry Pi 3 Model B](Raspberry-Pi-3-LEMP-Deployment)
-  * [Installing on Raspberry Pi / Orange Pi (Headless)](Raspberry-Pi-Headless-Installation)
-  * [Local Deployment using Ubuntu 20.04 LTS](Ubuntu-20.04-Installation)
-  * [Postfix and Gmail SMTP Server](Setting-Up-OSPOS-with-Postfix-and-Gmail-SMTP-Server)
-  * [Local Deployment using Ubuntu 24.04 LTS or Linux Mint](Ubuntu-24.04-22.04-Installation)
-  * [Upgrading to MySQL 8.x](Upgrading-to-MySQL-8.x)
+### Linux
+- [Ubuntu 24.04/22.04](Ubuntu-24.04-22.04-Installation)
+- [Ubuntu 20.04](Ubuntu-20.04-Installation)
+- [LEMP (Nginx)](Local-Deployment-using-LEMP)
+
+### Raspberry Pi
+- [Headless Install](Raspberry-Pi-Headless-Installation)
+- [Pi 3 & 4 LEMP](Raspberry-Pi-3-4-LEMP-Deployment)
+- [Pi 3 Model B](Raspberry-Pi-3-LEMP-Deployment)
+
+### Windows/Mac
+- [XAMPP (Testing)](XAMPP-Installation)
+- [MAMP for Windows](Local-Deployment-using-MAMP-for-Windows)
+- [Windows Local](Windows-Local-Installation)
+- [IIS Deployment](IIS-Deployment)
+
+### Cloud/Docker
+- [Docker Install](Getting-Started-installations#local-docker-install)
+- [DigitalOcean](Getting-Started-installations#cloud-deploy-installation)
 
 ***
 
-_If you like the project, consider [buying us a coffee](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=MUN6AEG7NY6H8)._
+## Configuration
+
+- [Store Config](Configuration)
+- [Printing](Printing)
+- [Printing Support](Printing-support)
+- [Weighted Barcodes](Weighted-Barcodes)
+- [Localization](Localisation-support)
+- [Taxes](Taxes)
+- [India GST](India-GST)
+- [Email/SMTP](Setting-Up-OSPOS-with-Postfix-and-Gmail-SMTP-Server)
+- [MySQL 8.x Upgrade](Upgrading-to-MySQL-8.x)
+
+***
+
+## User Guides
+
+### Employees
+- [Employees](Employees)
+- [Permissions](Menu-and-Permissions)
+
+### Inventory
+- [Items](Items)
+- [Item Kits](Item-Kits)
+- [Inventory Items](Inventory-Items)
+- [Inventory Kits](Inventory-Kits)
+- [Stocktake](Stocktake)
+- [Import CSV](Import-data-from-CSV-file)
+
+### Sales
+- [Sales Register](Sales)
+- [Sales Modes](Sales-Modes)
+- [Restaurant](Sales-Restaurant)
+- [Work Orders](Work-Orders)
+- [POS](Pos)
+
+### Financials
+- [Expenses](Expenses)
+- [Payments](Payment-Processing)
+- [Alternate Currency](Alternate-Currency-Receipts-and-Invoices)
+- [Purchasing](Purchasing)
+
+***
+
+## Developer Docs
+
+### Setup
+- [Development Index](Development-Index)
+- [Dev Environment](Development-Environment)
+- [Error Logging](Error-Logging)
+- [Webserver Overview](Webserver-Overview)
+
+### Customization
+- [Custom Sales Field](Custom-Sales-Field)
+- [Add New Report](How-to-add-a-new-report)
+- [Database Layout](Database-Layout)
+
+### Translations
+- [User Translations](Adding-translations)
+- [Dev Translations](Developer-Translations)
+
+***
+
+## Contributing
+
+- [Milestones & Labels](Milestones-and-Labels)
+- [Issue Guidelines](Why-my-issue-was-closed?)
+
+***
+
+_IF you like this project, consider [buying us a coffee](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=MUN6AEG7NY6H8)._
