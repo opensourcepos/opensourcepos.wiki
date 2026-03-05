@@ -20,21 +20,21 @@ docker-compose -f docker-compose.dev.yml up
 
 ## Workflow
 
-Obviously as github does, by pull request, there's no extended process of "reviews", the pull are accepted once any developer of OSPOS revised and confirm works, but try to adhere to coding standard and documentation as described in this document.
+Obviously as github does, by pull request, there's no extended process of "reviews", the pull are accepted once any developer revised and confirm works, but try to adhere to coding standard and documentation as described in this document.
 
-Please read the [OSPOS development index code tips and help](Development-Index#development-code-tips-and-help) wiki page section for more detailed information on.
+Please read the [development index code tips and help](Development-Index#development-code-tips-and-help) wiki page section for more detailed information on.
 
 ## Code style
 
-OSPOS tries to adhere to [CodeIgniter 4 coding style](https://codeigniter4.github.io/userguide4/concepts/structure.html), must read carefully.
+The application tries to adhere to [CodeIgniter 4 coding style](https://codeigniter4.github.io/userguide4/concepts/structure.html), must read carefully.
 
-**IMPORTANT**: as discussed in #389, but due OSPOS was a migration from CI3 some portions of the code might not comply yet. Please do not make pull requests only to format old code, do this only if new features are involved.
+**IMPORTANT**: as discussed in #389, but due the application was a migration from CI3 some portions of the code might not comply yet. Please do not make pull requests only to format old code, do this only if new features are involved.
 
 Always check the [Development code tips and help](Development-Index#development-code-tips-and-help) for how to code the controllers and views respect the models.
 
 ## Code documentation
 
-OSPOS generates code documentation using PHPDoc. For more details see [issue 1278](https://github.com/jekkos/opensourcepos/issues/1278).
+The application generates code documentation using PHPDoc. For more details see [issue 1278](https://github.com/jekkos/opensourcepos/issues/1278).
 Code documentation can be read using IDE tools that support PHPDoc.
 See the [CodeIgniter 4 user guide](https://codeigniter4.github.io/userguide4/) for framework documentation.
 
@@ -98,4 +98,4 @@ After the container is launched the xdebug connection should be available on por
 
 * [Development index](Development-Index#tech-architecture)
 * [Development code tips and help](Development-Index#development-code-tips-and-help)
-* [Error logging in OSPOS](Error-Logging)
+* [Error Logging](Error-Logging)

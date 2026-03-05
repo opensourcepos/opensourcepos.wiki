@@ -23,7 +23,7 @@
 
 ## Overview
 
-OSPOS is an open source application evolved from [PHP Point Of Sale](https://github.com/daN4cat/PHP-Point-Of-Sale). [![GitHub version](https://badge.fury.io/gh/jekkos%2Fopensourcepos.svg)](https://badge.fury.io/gh/jekkos%2Fopensourcepos)
+Open Source Point of Sale is an open source application evolved from [PHP Point Of Sale](https://github.com/daN4cat/PHP-Point-Of-Sale). [![GitHub version](https://badge.fury.io/gh/jekkos%2Fopensourcepos.svg)](https://badge.fury.io/gh/jekkos%2Fopensourcepos)
 
 [![Translation status](https://translate.opensourcepos.org/widgets/opensourcepos/-/svg-badge.svg)](https://translate.opensourcepos.org/engage/opensourcepos/?utm_source=widget)
 
@@ -74,7 +74,7 @@ For full details, see [Minimum Server Requirements](Minimum-Server-Requirements)
 
 ## Architecture
 
-OSPOS is built on **CodeIgniter 4** framework. Read the [CodeIgniter 4 documentation](https://codeigniter4.github.io/userguide4/) for framework reference.
+The application is built on **CodeIgniter 4** framework. Read the [CodeIgniter 4 documentation](https://codeigniter4.github.io/userguide4/) for framework reference.
 
 Additional technologies used:
 - **jQuery** - JavaScript library
@@ -102,7 +102,7 @@ opensourcepos/
 
 ### MVC Pattern
 
-OSPOS follows the Model-View-Controller (MVC) pattern managed by CodeIgniter 4.
+The application follows the Model-View-Controller (MVC) pattern managed by CodeIgniter 4.
 
 - **Controllers** handle HTTP requests and business logic
 - **Models** interact with the database
@@ -112,7 +112,7 @@ Read the [CodeIgniter 4 MVC documentation](https://codeigniter4.github.io/usergu
 
 ### Controllers
 
-Key controllers in OSPOS:
+Key controllers:
 
 | Controller | Purpose |
 |------------|---------|
@@ -132,7 +132,7 @@ All models are loaded automatically. See `app/Config/Autoload.php` for load orde
 
 ### Filters
 
-OSPOS uses CodeIgniter 4 filters for:
+The application uses CodeIgniter 4 filters for:
 
 - **Session/Authentication** - Verify logged-in user
 - **Configuration loading** - Make config available globally
@@ -278,7 +278,7 @@ Detailed documentation for specific features:
 ## See Also
 
 - [Development Environment Setup](Development-Environment)
-- [Error Logging in OSPOS](Error-Logging)
+- [Error Logging](Error-Logging)
 - [Adding Translations](Adding-translations)
 - [Minimum Server Requirements](Minimum-Server-Requirements)
 - [Getting Started - Installation](Getting-Started-installations)

@@ -19,7 +19,7 @@
 
 ## Quick Start
 
-**The fastest way to try OSPOS:**
+**The fastest way to try:**
 
 1. Download the latest release from [GitHub Releases](https://github.com/opensourcepos/opensourcepos/releases)
 2. Set up a LAMP/LEMP stack with PHP 8.1+
@@ -80,7 +80,7 @@ Navigate to your web root:
 cd /var/www/html
 ```
 
-#### Step 4: Download OSPOS
+#### Step 4: Download
 
 Download the latest release from [GitHub Releases](https://github.com/opensourcepos/opensourcepos/releases) and extract it to your web directory.
 
@@ -116,7 +116,7 @@ sudo chown -R www-data:www-data /var/www/html
 sudo chmod -R 750 /var/www/html/writable
 ```
 
-#### Step 9: Access OSPOS
+#### Step 9: Access the application
 
 Open your browser and navigate to:
 - `http://localhost/public` or
@@ -185,7 +185,7 @@ service apache2 restart
 
 > **Note:** Ensure PHP 8.1+ is installed. PHP 7.4 and below is NOT supported.
 
-#### Step 5: Download OSPOS
+#### Step 5: Download
 
 Download the latest release from [GitHub Releases](https://github.com/opensourcepos/opensourcepos/releases).
 
@@ -204,7 +204,7 @@ mysql -u root -e "FLUSH PRIVILEGES;"
 mysql -u admin -ppointofsale -D ospos < /var/www/html/app/Database/database.sql
 ```
 
-#### Step 8: Access OSPOS
+#### Step 8: Access the application
 
 Open your browser and navigate to: `http://<your-droplet-ip>/public`
 
@@ -259,7 +259,7 @@ For more help, see [FAQ in README](https://github.com/opensourcepos/opensourcepo
 
 - [Minimum Server Requirements](Minimum-Server-Requirements)
 - [Getting Started Usage](Getting-Started-usage)
-- [OSPOS Development Index](Development-Index)
+- [Development Index](Development-Index)
 - [Hardware Support](Supported-hardware-datasheet)
 
 ---

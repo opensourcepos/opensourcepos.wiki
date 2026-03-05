@@ -19,14 +19,14 @@ A **web-based Point of Sale (POS) application** for managing stock and tracking 
 
 See the [Complete Feature Datasheet](Complete-feature-datasheet) for more information.
 
-## Quick Links
+## Documentation Overview
 
 ### User Documentation
 
 | Topic | Description |
 |-------|-------------|
-| [Getting Started - Installation](Getting-Started-installations) | Install OSPOS on your server |
-| [Getting Started - Usage](Getting-Started-usage) | Learn how to use OSPOS |
+| [Getting Started - Installation](Getting-Started-installations) | Install on your server |
+| [Getting Started - Usage](Getting-Started-usage) | Learn how to use the application |
 | [Minimum Server Requirements](Minimum-Server-Requirements) | System requirements |
 | [Hardware Support](Supported-hardware-datasheet) | Supported printers, scanners, etc. |
 | [Printing Configuration](Printing) | Configure receipt printers |
@@ -39,7 +39,7 @@ See the [Complete Feature Datasheet](Complete-feature-datasheet) for more inform
 | [Development Index](Development-Index) | Technical documentation index |
 | [Development Environment](Development-Environment) | Set up development environment |
 | [Error Logging](Error-Logging) | Debug and logging |
-| [Adding Translations](Adding-translations) | Help translate OSPOS |
+| [Adding Translations](Adding-translations) | Help translate |
 | [Localisation Support](Localisation-support) | Language configuration |
 
 ### Installation Guides
@@ -51,6 +51,9 @@ See the [Complete Feature Datasheet](Complete-feature-datasheet) for more inform
 | [LEMP (Nginx)](Local-Deployment-using-LEMP) | Linux/Nginx |
 | [XAMPP](XAMPP-Installation) | Windows/Mac (testing only) |
 | [Raspberry Pi](Raspberry-Pi-Headless-Installation) | Raspberry Pi |
+| [Ubuntu 20.04](Ubuntu-20.04-Installation) | Ubuntu 20.04 LTS |
+| [Ubuntu 24.04/22.04](Ubuntu-24.04-22.04-Installation) | Ubuntu/Mint |
+| [Windows Local](Windows-Local-Installation) | Windows localhost |
 
 ## Support
 
@@ -71,9 +74,9 @@ See the [Complete Feature Datasheet](Complete-feature-datasheet) for more inform
 
 See [Minimum Server Requirements](Minimum-Server-Requirements) for full details.
 
-## Screenshots
+## Screenshot
 
-![OSPOS Screenshot](https://user-images.githubusercontent.com/39026625/39675392-1bd817ae-518d-11e8-8856-e17d867e0056.jpg)
+![Screenshot](https://user-images.githubusercontent.com/39026625/39675392-1bd817ae-518d-11e8-8856-e17d867e0056.jpg)
 
 ## License
 

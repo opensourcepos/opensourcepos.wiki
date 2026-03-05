@@ -17,7 +17,7 @@ Logging is not activated by default. There are two places to check for errors: *
 
 Depends on the browser, but this should apply for firefox/palemoon and chromium/chrome.
 
-1. Before loading the OSPOS page with an issue, hit the F12 key
+1. Before loading the page with an issue, hit the F12 key
 2. the screen will split in two parts, that second new part is the web-browser devel tool
 3. the second part has a "network" tab, go/hit in that network tab
 4. all the web traffic to the ospos will be displayed, all the request and response
@@ -64,7 +64,7 @@ CustomLog "${INSTALL_DIR}/logs/access.log" common
 
 If the error is due to something going haywire in the application code then you might need to activate the PHP error log.
 
-There are two aspects to it. The first is identifying where the log is to be created and the second is establishing what should be written to the log. OSPOS also provides the option of displaying errors directly to the user in the Web page but it's good for debugging reason but not a good idea to leave it on for security reason on production deployments. To have the PHP error messages thrown in your page, set `CI_ENVIRONMENT = development` in your `.env` file.
+There are two aspects to it. The first is identifying where the log is to be created and the second is establishing what should be written to the log. The application also provides the option of displaying errors directly to the user in the Web page but it's good for debugging reason but not a good idea to leave it on for security reason on production deployments. To have the PHP error messages thrown in your page, set `CI_ENVIRONMENT = development` in your `.env` file.
 
 The PHP configuration file (php.ini) is used to describe the error log. The php.ini file is typically found in the root folder of the PHP installation, however it doesn't have to be located there (as described on page http://php.net/manual/en/configuration.file.php).
 
