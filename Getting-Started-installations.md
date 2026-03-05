@@ -1,110 +1,267 @@
-* 🖫 [Local Install](#local-install)
-  * 💻 [Own Local Deploy Install](#local-deploy-install)
-  * 🖳 [Local Docker Deploy Install](#local-docker-install)
-* 📶 [Cloud Install](#cloud-install)
-  * 🖧 [Cloud Deploy Installation](#cloud-deploy-installation)
-  * [Others OSs Install guides](#other-install-guides)
+# Getting Started - Installation
 
-**After reading this read also [Getting Started Usage](Getting-Started-usage)** 
+[← Back to Home](Home) | [Minimum Requirements](Minimum-Server-Requirements) | [Usage Guide](Getting-Started-usage)
 
-# Installation
-----------------------
+---
 
-Please follow the instructions here as closely as possible, otherwise we won't be able to support you in case of issues.
+## Table of Contents
 
-___We will be installing a prebuilt version of OSPOS.  Do not click on the Green "Clone or Download" button found in the Code view of GitHub.  It is NOT a working copy of OSPOS.  Instead, in the following instructions, we will be retrieving and installing a prebuilt official release.___
+- [Quick Start](#quick-start)
+- [Server Requirements](#server-requirements)
+- [Installation Methods](#installation-methods)
+  - [Local Install (Unix/Linux)](#local-deploy-install-for-unixlinux-environments)
+  - [Docker Install](#local-docker-install)
+  - [Cloud Install (DigitalOcean)](#cloud-deploy-installation)
+- [Other Installation Guides](#other-installation-guides)
+- [Post-Installation](#post-installation)
 
-## Local Deploy install for Unix/Linux environments.
+---
 
-1. **Terminal** windows must be open: in MacOSX at Finder->Accesories->Terminal in Linux at Menu->SystemTools->Terminal, then a window with prompt will show, it's best to elevate to root access with `sudo su` command.
+## Quick Start
 
-2. **Dependencies** Install: Apache2, MariaDB, PHP with openssl, curl, gd, intl, bcmath, mbstring, xml and json. In MAC all these are included in MAMP. In Linux for Debian-based distributions you need `apt-get install apache2 mariadb-server php-curl php-mysql php-gd php-intl php-mbstring php-xml php-bcmath`. For RPM-based distributions use `yum install httpd mysql-server php php-bcmath php-dba php-gd php-mbstring php-xml`. Now finally enable the mod-rewrite module by entering the `a2enmod rewrite` command.
-  
-  **Note:** PHP 8.1 to 8.4 is required. PHP 7.4 and below is NOT supported.
+**The fastest way to try OSPOS:**
 
-3. **Htdocs** working directory: Change the working directory in the current terminal window, assuming the `/var/www/html` as the web root html document directory and you can move to by executing `cd /var/www/html` but remember this depends of the Operating System Apache2 install
+1. Download the latest release from [GitHub Releases](https://github.com/opensourcepos/opensourcepos/releases)
+2. Set up a LAMP/LEMP stack with PHP 8.1+
+3. Import `app/Database/database.sql` into MySQL/MariaDB
+4. Configure `.env` with your database credentials
+5. Browse to `http://localhost/public`
+6. Login with `admin` / `pointofsale`
 
-4. **Download** the latest version from the [release section](https://github.com/opensourcepos/opensourcepos/releases) and uncompress it to the htdoc directory
+---
 
-5. **Create** database and access: executing in same terminal `mysql -u root -e "CREATE SCHEMA ospos;CREATE USER 'admin'@'%' IDENTIFIED BY 'pointofsale';GRANT ALL PRIVILEGES ON ospos . * TO 'admin'@'%' IDENTIFIED BY 'pointofsale' WITH GRANT OPTION;FLUSH PRIVILEGES;"`
+## Server Requirements
 
-6. **Populate** database with that other command in same terminal `mysql -u admin -ppointofsale -D ospos < /var/www/html/app/Database/database.sql`
+Before installing, ensure your server meets the [Minimum Server Requirements](Minimum-Server-Requirements).
 
-7. **Browse** use the web browser and run from `http://localhost/public` or better `http://127.0.0.1/public` 
+### Summary
 
-8. **Login** by using username as **admin** and the password **pointofsale** and then enjoy the software.
+| Component | Minimum | Recommended |
+|-----------|---------|-------------|
+| PHP | 8.1 | 8.3 - 8.4 |
+| MySQL/MariaDB | 5.7 / 10.x | 8.0 / 10.5+ |
+| Apache | 2.4 | 2.4 |
+| Web Browser | Firefox 34+, Chrome 40+ | Modern browser |
 
-Now next to [Getting Started Usage](Getting-Started-usage)
+⚠️ **PHP ≤ 7.4 is NOT supported**
 
-## Local Docker install
+---
 
-1. **Terminal** windows must be open: in MacOSX at Finder->Accesories->Terminal in Linux at Menu->SystemTools->Terminal, then a window with prompt will show, in Linux flavors must gain root access only for next step with `sudo su` command
+## Installation Methods
 
-2. **Dependencies** install: docker.io, please refer to the docker documentation for better instructions: in MAC all included in `docker.img` file by launching it, drag Moby the whale to the Applications folder and later relaunch service from Finder, in Linux for Deb and RPM based distribution are `apt-get install docker.io` or/and `yum-config-manager --add-repo https://download.docker.com/linux/centos/docker-ce.repo;yum install -y docker-ce` respectively, oldstable deb distributions may need "backports" or "external" repositories. After install hit "CRTL+D" to exit the root shell.
+### Local Deploy Install for Unix/Linux Environments
 
-3. **Dockerplace** working directory for the dockerfile of ospos: this change the working directory in the current terminal window, assuming the `~` represent your home with a docker root document directory and you can move to by executing `mkdir ~/osposdocker;cd ~/osposdocker`.
+#### Step 1: Open Terminal
 
-4. **Download** the latest version of from the [release section](https://github.com/opensourcepos/opensourcepos/releases) and uncompress it to the htdoc directory
+Open a terminal window. On macOS, find it at `Finder → Accessories → Terminal`. On Linux, find it at `Menu → System Tools → Terminal`. For commands requiring root access, use `sudo su`.
 
-5. **Build+Run** the image with following commands `docker-compose build` and then later `docker-compose up`, take **in consideration password administrative privileges** for the database users.
+#### Step 2: Install Dependencies
 
-Now next to [Getting Started Usage](Getting-Started-usage) More info in the wiki page [Extras for Docker cloud maintenance](Extras-for-Docker-cloud-maintenance) must be read.
+Install Apache2, MariaDB/MySQL, PHP, and required extensions:
 
-## See also:
+**Debian/Ubuntu:**
+```bash
+sudo apt-get install apache2 mariadb-server
+sudo apt-get install php-curl php-mysql php-gd php-intl php-mbstring php-xml php-bcmath
+sudo a2enmod rewrite
+```
 
-* [Getting Started with Open Source POS](home)
-  * [Feature datasheet and usage](complete-feature-datasheet)
-  * [Getting Started Usage](Getting-Started-usage)
-  * [Printing general info](Printing)
+**RHEL/CentOS/Fedora:**
+```bash
+sudo yum install httpd mysql-server php php-bcmath php-dba php-gd php-mbstring php-xml
+```
 
-# Cloud Install
--------------
+> **Note:** PHP 8.1 to 8.4 is required. PHP 7.4 and below is NOT supported.
 
-## Cloud Deploy installation
+#### Step 3: Prepare Web Directory
 
-For Cloud hosting we recommend [`DigitalOcean` (click here)](https://m.do.co/c/ac38c262507b) where you will get a **$100 free credit** and send a referral back to the project as a donation!
+Navigate to your web root:
+```bash
+cd /var/www/html
+```
 
-1. **Create** a [Digitalocean account](https://m.do.co/c/ac38c262507b) and once complete go log in.
+#### Step 4: Download OSPOS
 
-2. **Choose** a Debian Droplet by click the Create button in the top right hand corner, and later from the dropdown menu.
+Download the latest release from [GitHub Releases](https://github.com/opensourcepos/opensourcepos/releases) and extract it to your web directory.
 
-3. **OneClickApp** as the LAMP on 9 app, clik the One click apps link. Scroll down, and choose a size. Then scroll down to Choose a datacenter region. Select the region closest to you. Finally select a hostname as `osposdo`
+#### Step 5: Create Database
 
-4. **Connecting**: Now click the Create button to create your droplet. When your droplet has been created, you'll receive an email from DigitalOcean. This will have the information to log in. You now have the information needed to log in to your server. If you have Mac or Linux, you can use the built-in terminal program SSH as `ssh root@<digitalocean's-ip>`.
+```bash
+mysql -u root -e "CREATE SCHEMA ospos;"
+mysql -u root -e "CREATE USER 'admin'@'%' IDENTIFIED BY 'pointofsale';"
+mysql -u root -e "GRANT ALL PRIVILEGES ON ospos.* TO 'admin'@'%' IDENTIFIED BY 'pointofsale' WITH GRANT OPTION;"
+mysql -u root -e "FLUSH PRIVILEGES;"
+```
 
-5. **Install** software, apache and mysql/mariadb are already there. You only need to enable the mod-rewrite module by `a2enmod rewrite` then PHP modules by `apt-get install php-intl php-mbstring php-xml php-bcmath php-curl php-gd` Type "Y" when it asks if you want to continue. Finally restart service by `service apache2 restart`
-  
-  **Note:** Ensure PHP 8.1+ is installed. PHP 7.4 and below is NOT supported.
+#### Step 6: Import Database Schema
 
-6. **Download** the latest version from the [release section](https://github.com/opensourcepos/opensourcepos/releases) and uncompress it to a directory of choice
+```bash
+mysql -u admin -ppointofsale -D ospos < /var/www/html/app/Database/database.sql
+```
 
-7. **Create** database and access: executing in same terminal `mysql -u root -p -e "CREATE SCHEMA ospos;CREATE USER 'admin'@'%' IDENTIFIED BY 'pointofsale';GRANT ALL PRIVILEGES ON ospos . * TO 'admin'@'%' IDENTIFIED BY 'pointofsale' WITH GRANT OPTION;FLUSH PRIVILEGES;"` the DigitalOcean's password are in the filesystem, get with `cat /root/.digitalocean_password`
+#### Step 7: Configure Database Connection
 
-8. **Populate** database with that other command in same terminal `mysql -u admin -ppointofsale -D ospos < /var/www/html/app/Database/database.sql`
+Copy `.env.example` to `.env` and configure:
+```ini
+database.default.hostname = 'localhost'
+database.default.database = 'ospos'
+database.default.username = 'admin'
+database.default.password = 'pointofsale'
+```
 
-9. **Browse** using the web browser and run from `http://<digitalocean-ip>/public` changing the "digitalocean-ip" with that provided in the mail previously received.
+#### Step 8: Set Permissions
 
-10. **Login** by using username as **admin** and the password are **pointofsale** and then enjoy the software.
+```bash
+sudo chown -R www-data:www-data /var/www/html
+sudo chmod -R 750 /var/www/html/writable
+```
 
-Now next to [Getting Started Usage](Getting-Started-usage)
+#### Step 9: Access OSPOS
 
-More info in the wiki page [Extras for Docker cloud maintenance](Extras-for-Docker-cloud-maintenance) must be read.
+Open your browser and navigate to:
+- `http://localhost/public` or
+- `http://127.0.0.1/public`
 
-# Other probably outdated install guides
+#### Step 10: Login
 
-  * [Installing "opensourcepos" in windows and localhost](https://github.com/opensourcepos/opensourcepos/wiki/Installing-%22opensourcepos%22-in-windows-and-localhost)
-  * [Local Deployment using LEMP](https://github.com/opensourcepos/opensourcepos/wiki/Local-Deployment-using-LEMP)
-  * [Local Deployment using MAMP for Windows](https://github.com/opensourcepos/opensourcepos/wiki/Local-Deployment-using-MAMP-for-Windows)
-  * [Local Deployment using Xampp](https://github.com/opensourcepos/opensourcepos/wiki/OSPOS-using-Xampp-(recommended-for-testing-or-local-use-only).)
-  * [Deployment of OSPOS with LEMP on Raspberry Pi 3 Model B](https://github.com/opensourcepos/opensourcepos/wiki/OSPOS-EXTRAS-Deployment-of-OSPOS-with-LEMP-on-Raspberry-Pi-3-Model-B)
-  * [Installing on Raspberry PI Orange PI (Headless OSPOS)](https://github.com/opensourcepos/opensourcepos/wiki/Installing-on-Raspberry-PI---Orange-PI-(Headless-OSPOS))
-  * [OSPOS install lighttpd and mariadb debian like](OSPOS-install-lighttpd-and-mariadb-debian-like)
+- **Username:** `admin`
+- **Password:** `pointofsale`
 
-# See also:
+---
 
-* [Getting Started with Open Source POS](home)
-  * [Feature datasheet and usage](complete-feature-datasheet)
-  * [Getting Started Usage](Getting-Started-usage)
-  * [Printing general info](Printing)
-* [Requirements data sheet](development-index#requirements)
-* [Extras for Docker cloud maintenance](Extras-for-Docker-cloud-maintenance)
+### Local Docker Install
+
+#### Step 1: Install Docker
+
+Install Docker following the [official Docker documentation](https://docs.docker.com/get-docker/) for your platform.
+
+#### Step 2: Prepare Directory
+
+```bash
+mkdir ~/osposdocker
+cd ~/osposdocker
+```
+
+#### Step 3: Download and Extract
+
+Download the latest release from [GitHub Releases](https://github.com/opensourcepos/opensourcepos/releases) and extract to your directory.
+
+#### Step 4: Build and Run
+
+```bash
+docker-compose build
+docker-compose up
+```
+
+> **Warning:** The default Docker setup is NOT suited for production. Change default passwords before exposing publicly.
+
+---
+
+### Cloud Deploy Installation
+
+For cloud hosting, we recommend [**DigitalOcean**](https://m.do.co/c/ac38c262507b) where you can get a **$100 free credit** while supporting the project!
+
+#### Step 1: Create Account
+
+Create a [DigitalOcean account](https://m.do.co/c/ac38c262507b).
+
+#### Step 2: Create Droplet
+
+Choose a Debian/Ubuntu Droplet with LAMP or One-Click app.
+
+#### Step 3: Connect to Server
+
+```bash
+ssh root@<your-droplet-ip>
+```
+
+#### Step 4: Install Dependencies
+
+```bash
+a2enmod rewrite
+apt-get install php-intl php-mbstring php-xml php-bcmath php-curl php-gd
+service apache2 restart
+```
+
+> **Note:** Ensure PHP 8.1+ is installed. PHP 7.4 and below is NOT supported.
+
+#### Step 5: Download OSPOS
+
+Download the latest release from [GitHub Releases](https://github.com/opensourcepos/opensourcepos/releases).
+
+#### Step 6: Create Database
+
+```bash
+mysql -u root -e "CREATE SCHEMA ospos;"
+mysql -u root -e "CREATE USER 'admin'@'%' IDENTIFIED BY 'pointofsale';"
+mysql -u root -e "GRANT ALL PRIVILEGES ON ospos.* TO 'admin'@'%';"
+mysql -u root -e "FLUSH PRIVILEGES;"
+```
+
+#### Step 7: Import Database
+
+```bash
+mysql -u admin -ppointofsale -D ospos < /var/www/html/app/Database/database.sql
+```
+
+#### Step 8: Access OSPOS
+
+Open your browser and navigate to: `http://<your-droplet-ip>/public`
+
+#### Step 9: Login
+
+- **Username:** `admin`
+- **Password:** `pointofsale`
+
+---
+
+## Post-Installation
+
+After successful installation:
+
+1. Change the admin password immediately
+2. Configure your store settings in **Store Config**
+3. Set up employees and permissions
+4. Add your inventory items
+5. Configure taxes and payment methods
+
+See [Getting Started Usage](Getting-Started-usage) for detailed configuration.
+
+---
+
+## Other Installation Guides
+
+- [Local Deployment using LEMP (Nginx)](Local-Deployment-using-LEMP)
+- [Local Deployment using MAMP for Windows](Local-Deployment-using-MAMP-for-Windows)
+- [Local Deployment using XAMPP](OSPOS-using-Xampp-(recommended-for-testing-or-local-use-only).)
+- [Deployment on Raspberry Pi](Installing-on-Raspberry-PI---Orange-PI-(Headless-OSPOS))
+- [Ubuntu 24.04/22.04 LTS Install](Ubuntu-24.04-LTS,-22.04-LTS,-or-Linux-Mint-21.3-Cinnamon-Installation)
+- [Ubuntu 20.04 LTS Install](Ubuntu-20.04.4-LTS-Install)
+
+---
+
+## Troubleshooting
+
+### Common Issues
+
+| Issue | Solution |
+|-------|----------|
+| "system folder missing" | Download a release build, not source code. Or run `npm install` and build. |
+| Login error | Check database credentials in `.env` file |
+| Blank page | Check PHP error logs, enable `display_errors` in development |
+| Permission errors | Run `chmod -R 750 writable` and `chown -R www-data:www-data writable` |
+
+For more help, see [FAQ in README](https://github.com/opensourcepos/opensourcepos#faq) or [create an issue](https://github.com/opensourcepos/opensourcepos/issues/new).
+
+---
+
+## See Also
+
+- [Minimum Server Requirements](Minimum-Server-Requirements)
+- [Getting Started Usage](Getting-Started-usage)
+- [OSPOS Development Index](OSPOS-development-index)
+- [Hardware Support](Supported-hardware-datasheet)
+
+---
+
+_If you like the project and are making money out of it, consider [buying us a coffee](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=MUN6AEG7NY6H8)._

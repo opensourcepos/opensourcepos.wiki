@@ -1,38 +1,90 @@
-# Introduction
+# Open Source Point of Sale
 
-**A Web-based Point of Sale (POS) application that provides for managing stock and tracking sales. It can print receipts, quotes and invoices.** See more below the [Documentation](#documentation)
+[Demo](https://demo.opensourcepos.org/) | [Requirements](Minimum-Server-Requirements) | [Installation](Getting-Started-installations) | [Usage Guide](Getting-Started-usage)
 
-- Multilanguage (UI) and Multiuser (MU) with module access control and different UI themes
-- Stock management (Items and Kits) and Inventory Control with Barcode generation
-- Point of Sale (POS), Sale/Return register with transactions logging and printing support
-- Customer Relationship Management (CRM), basic database management of Suppliers and Customers
-- Restaurant support, with Table management, Receipt and invoice printing/emailing also
-- Expenses module integrated with simple ui registers
-- Reporting
-- Please visit the [Complete feature data sheet](Complete-feature-datasheet) page for more information
+---
 
-![](https://user-images.githubusercontent.com/39026625/39675392-1bd817ae-518d-11e8-8856-e17d867e0056.jpg)
+A **web-based Point of Sale (POS) application** for managing stock and tracking sales. Features receipt printing, quotations, and invoicing.
 
-# Documentation
+## Key Features
 
-##### Support and help:
+| Category | Features |
+|----------|----------|
+| **Sales** | Point of Sale register, Sales/Returns with transaction logging, Receipt printing |
+| **Inventory** | Stock management, Items and Kits, Barcode generation, Stocktake |
+| **Customers** | CRM, Customer/Supplier database, Gift cards, Rewards |
+| **Restaurant** | Table management, Kitchen printing |
+| **Financials** | Expenses tracking, Cash up function, Multi-currency support |
+| **Reporting** | Sales reports, Inventory status, Custom reports |
 
-If you need assistance you can create [a support ticket by clicking here](https://github.com/opensourcepos/opensourcepos/issues/new). Please make sure you fill in the template information.
+See the [Complete Feature Datasheet](Complete-feature-datasheet) for more information.
+
+## Quick Links
 
 ### User Documentation
 
-* [Getting Started with Open Source POS](#)
-  * [OSPOS Feature datasheet and usage](Complete-feature-datasheet)
-  * [Getting Started - Installation](Getting-Started-installations)
-  * [Getting Started - Usage](DOCS-USERS-Getting-Started-usage)
-* [OSPOS hardware support](Supported-hardware-datasheet)
-  * [OSPOS Printing general info](DOCS-USERS-for-OSPOS-Printing)
-  * [OSPOS Weighted Barcode info](Weighted-Barcodes)
-* [Technical and Development](#technical-and-development)
-  * [OSPOS-development-index](OSPOS-development-index)
+| Topic | Description |
+|-------|-------------|
+| [Getting Started - Installation](Getting-Started-installations) | Install OSPOS on your server |
+| [Getting Started - Usage](Getting-Started-usage) | Learn how to use OSPOS |
+| [Minimum Server Requirements](Minimum-Server-Requirements) | System requirements |
+| [Hardware Support](Supported-hardware-datasheet) | Supported printers, scanners, etc. |
+| [Printing Configuration](Printing) | Configure receipt printers |
+| [Weighted Barcodes](Weighted-Barcodes) | Configure scale barcodes |
 
-### Technical and Development Documentation
+### Developer Documentation
 
-The documentation of [installation, development and technical and / or advanced aspects](OSPOS-development-index) is in the specific documentation wiki [OSPOS-development-index](OSPOS-development-index), it is warned that for this area it is required to read a lot and be attentive to the respective information.
+| Topic | Description |
+|-------|-------------|
+| [OSPOS Development Index](OSPOS-development-index) | Technical documentation index |
+| [Development Environment](OSPOS-Environment-Development) | Set up development environment |
+| [Error Logging](OSPOS-DEVEL-for-Error-Logging-in-OSPOS) | Debug and logging |
+| [Adding Translations](Adding-translations) | Help translate OSPOS |
+| [Localisation Support](Localisation-support) | Language configuration |
 
+### Installation Guides
 
+| Guide | Platform |
+|-------|----------|
+| [Docker Install](Getting-Started-installations#local-docker-install) | Docker (recommended) |
+| [Local LAMP Install](Getting-Started-installations#local-deploy-install-for-unixlinux-environments) | Linux/Mac |
+| [LEMP (Nginx)](Local-Deployment-using-LEMP) | Linux/Nginx |
+| [XAMPP](OSPOS-using-Xampp-(recommended-for-testing-or-local-use-only).) | Windows/Mac (testing only) |
+| [Raspberry Pi](Installing-on-Raspberry-PI---Orange-PI-(Headless-OSPOS)) | Raspberry Pi |
+
+## Support
+
+- **Create a ticket:** [GitHub Issues](https://github.com/opensourcepos/opensourcepos/issues/new)
+- **Chat:** [Gitter](https://app.gitter.im/#/room/#opensourcepos_Lobby:gitter.im)
+- **Wiki:** You're reading it!
+
+## System Requirements
+
+| Component | Minimum | Recommended |
+|-----------|---------|-------------|
+| **PHP** | 8.1 | 8.3 - 8.4 |
+| **MySQL/MariaDB** | 5.7 / 10.x | 8.0 / 10.5+ |
+| **Apache** | 2.4 | 2.4 |
+| **Browser** | Firefox 34+, Chrome 40+ | Modern browser |
+
+⚠️ **PHP ≤ 7.4 is NOT supported**
+
+See [Minimum Server Requirements](Minimum-Server-Requirements) for full details.
+
+## Screenshots
+
+![OSPOS Screenshot](https://user-images.githubusercontent.com/39026625/39675392-1bd817ae-518d-11e8-8856-e17d867e0056.jpg)
+
+## License
+
+Open Source Point of Sale is licensed under MIT terms. The footer signature must be retained in every page.
+
+See [LICENSE](https://github.com/opensourcepos/opensourcepos/blob/master/LICENSE) for details.
+
+---
+
+## Donate
+
+If you like this project and are making money out of it, consider [buying us a coffee](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=MUN6AEG7NY6H8) to help keep development going.
+
+[![Donate](https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=MUN6AEG7NY6H8)
