@@ -1,4 +1,3 @@
-# Minimum Server Requirements
 
 [← Back to Installation Guides](Getting-Started-installations) | [Home](Home)
 

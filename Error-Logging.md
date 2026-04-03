@@ -1,4 +1,3 @@
-# Error Logging
 
 [← Back to Development Index](Development-Index)
 

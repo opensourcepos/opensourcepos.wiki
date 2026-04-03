@@ -1,4 +1,3 @@
-# Purchasing
 
 [← Back to Usage Guide](Getting-Started-usage) | [Home](Home)
 

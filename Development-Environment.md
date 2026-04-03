@@ -1,4 +1,3 @@
-# Development Environment
 
 1. Read the [Requirements section in Development Index](Development-Index#server-requirements).
 2. Read the [Architecture section](Development-Index#architecture) first.

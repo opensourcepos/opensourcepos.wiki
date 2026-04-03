@@ -1,4 +1,3 @@
-# Printing Support
 
 [← Back to Configuration](Configuration) | [Home](Home)
 

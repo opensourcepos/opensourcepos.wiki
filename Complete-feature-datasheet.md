@@ -1,4 +1,3 @@
-# Complete Feature Datasheet
 
 [← Back to Home](Home)
 

@@ -1,4 +1,3 @@
-# Why My Issue Was Closed?
 
 [← Back to Home](Home)
 

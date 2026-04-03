@@ -1,4 +1,3 @@
-# Weighted Barcodes
 
 [← Back to Configuration](Configuration) | [Home](Home)
 

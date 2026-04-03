@@ -1,4 +1,3 @@
-# Milestones and Labels
 
 [← Back to Home](Home)
 

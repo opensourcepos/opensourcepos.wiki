@@ -1,4 +1,3 @@
-# How to Add a New Report
 
 [← Back to Developer Docs](Development-Index) | [Home](Home)
 

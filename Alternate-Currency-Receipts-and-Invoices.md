@@ -1,4 +1,3 @@
-# Alternate Currency Receipts and Invoices
 
 [← Back to Usage Guide](Getting-Started-usage) | [Home](Home)
 

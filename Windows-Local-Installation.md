@@ -1,4 +1,3 @@
-# Windows Local Installation
 
 [← Back to Installation Guides](Getting-Started-installations) | [Home](Home)
 

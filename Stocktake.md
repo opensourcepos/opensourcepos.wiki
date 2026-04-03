@@ -1,4 +1,3 @@
-# Stocktake
 As every year a stocktake is needed to check if the amounts in the point of sale correspond with reality, I decided to do a short writeup on an approach for doing a stocktake using OSPOS.
 
 ## Create a new employee

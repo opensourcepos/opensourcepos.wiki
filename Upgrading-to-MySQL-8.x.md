@@ -1,4 +1,3 @@
-# Upgrading to MySQL 8.x
 
 [← Back to Configuration](Configuration) | [Home](Home)
 

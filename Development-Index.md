@@ -1,4 +1,3 @@
-# Development Index
 
 [← Back to Home](Home) | [Installation](Getting-Started-installations) | [Error Logging](Error-Logging)
 

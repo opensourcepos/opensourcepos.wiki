@@ -1,4 +1,3 @@
-# Custom Sales Field
 
 [← Back to Developer Docs](Development-Index) | [Home](Home)
 
