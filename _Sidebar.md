@@ -89,7 +89,7 @@
 - [Webserver Overview](Webserver-Overview)
 
 ### Customization
-- [Custom Sales Field](Custom-Sales-Field)
+- [Item Attributes](Item-Attributes)
 - [Add New Report](How-to-add-a-new-report)
 - [Database Layout](Database-Layout)
 
