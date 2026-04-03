@@ -23,9 +23,7 @@
 - [LEMP (Nginx)](Local-Deployment-using-LEMP)
 
 ### Raspberry Pi
-- [Headless Install](Raspberry-Pi-Headless-Installation)
-- [Pi 3 & 4 LEMP](Raspberry-Pi-3-4-LEMP-Deployment)
-- [Pi 3 Model B](Raspberry-Pi-3-LEMP-Deployment)
+- [Raspberry Pi Guide](Raspberry-Pi-Installation)
 
 ### Windows/Mac
 - [XAMPP (Testing)](XAMPP-Installation)
