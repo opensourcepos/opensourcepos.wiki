@@ -1,6 +1,10 @@
-# Overview
+[← Back to Usage Guide](Getting-Started-usage) | [Home](Home)
 
-In normal POS operations a sale is made and the amount paid for the sale is entered.  The sale cannot be completed until at least the amount due is entered as payment.  If more than the amount due is received then the Change Due is reported and it is assumed that the buyer received the change due.
+---
+
+## Overview
+
+In normal POS operations a sale is made and the amount paid for the sale is entered. The sale cannot be completed until at least the amount due is entered as payment. If more than the amount due is received then the Change Due is reported and it is assumed that the buyer received the change due.
 
 The amount of the payment and the amount refunded is tracked (along with when and who).
 

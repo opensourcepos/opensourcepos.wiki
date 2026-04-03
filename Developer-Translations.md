@@ -1,5 +1,3 @@
-# Adding Translations
-
 [← Back to Development Index](Development-Index)
 
 ---

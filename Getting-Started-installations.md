@@ -1,4 +1,3 @@
-# Getting Started - Installation
 
 [← Back to Home](Home) | [Minimum Requirements](Minimum-Server-Requirements) | [Usage Guide](Getting-Started-usage)
 

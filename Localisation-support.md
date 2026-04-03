@@ -1,4 +1,3 @@
-# Localisation Configuration
 
 Localisation was added in [issue 458](https://github.com/jekkos/opensourcepos/issues/458) and will require the `php-intl` extension. To make everything work correctly make sure that this is installed first. 
 

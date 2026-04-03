@@ -1,10 +1,12 @@
-# Add translations using Weblate
+[← Back to Home](Home)
+
+---
 
 Find our [Weblate website here](https://translate.opensourcepos.org) and sign up to help translating this fine application. After registering you can subscribe to different languages and you will be notified once a new translation is added.
 
 [![Translation status](https://translate.opensourcepos.org/widgets/opensourcepos/-/multi-green.svg)](https://translate.opensourcepos.org/engage/opensourcepos/?utm_source=widget)
 
-# Translations Guideline
+## Translations Guideline
 
 While not all guidelines will apply straight to all languages, we'd like to propose a few "Translation Guidelines" to be used and recommended for all translations:
 

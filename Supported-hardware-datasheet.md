@@ -1,4 +1,3 @@
-# Supported Hardware
 
 [← Back to Home](Home)
 

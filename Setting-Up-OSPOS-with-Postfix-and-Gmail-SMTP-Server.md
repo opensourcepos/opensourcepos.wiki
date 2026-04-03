@@ -1,4 +1,8 @@
-# Setup Postfix to work with Gmail on Linux Mint 21.3 Cinnamon, Ubuntu 22.04.4 LTS, or Ubuntu 24.04 LTS
+[← Back to Configuration](Configuration) | [Home](Home)
+
+---
+
+## Setup Postfix to work with Gmail on Linux Mint, Ubuntu 22.04, or Ubuntu 24.04
 
 You need 2-Step Verification on your Google Account and will need to request an app password to use Gmail:
 

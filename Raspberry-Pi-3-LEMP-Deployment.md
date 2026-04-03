@@ -1,4 +1,3 @@
-# Raspberry Pi 3 Model B LEMP Deployment
 
 [← Back to Installation Guides](Getting-Started-installations) | [Home](Home)
 

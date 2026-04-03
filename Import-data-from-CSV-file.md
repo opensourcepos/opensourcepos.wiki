@@ -1,4 +1,3 @@
-# Import Data from CSV
 
 [← Back to Usage Guide](Getting-Started-usage) | [Home](Home)
 

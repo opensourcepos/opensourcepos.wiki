@@ -1,6 +1,10 @@
-# Mapping the concepts
+# India GST
 
-* Tax Categories used to identify Tax Tiers for India GST.  Tax categories are assigned at an item level and are used to identify the tax rates to be applied by a specific tax jurisdiction.
+[← Back to Configuration](Configuration) | [Home](Home)
+
+---
+
+## Mapping the Concepts
 
 * In India there are essentially only only 3 tax jurisdictions (CGST, SGST, and IGST) (unlike the U.S. where there are numerous tax jurisdictions.  There are exceptions but the Destination Based Tax component should be able to handle those too.
 

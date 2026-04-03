@@ -1,4 +1,3 @@
-# Getting Started - Usage
 
 [← Back to Home](Home) | [Installation](Getting-Started-installations)
 

@@ -1,6 +1,8 @@
-# Office Module or Configuration module
+[← Back to Usage Guide](Getting-Started-usage) | [Home](Home)
 
-Allow to employee (the user) manage the complete system. Start by clicking the Office button. This will load a top list of tabs on screen. **Older versions of opensourcepos (3.0 and earlier) has a "configuration" event a "office"** module.
+---
+
+Allow employees (users) to manage the complete system. Start by clicking the Office button. This will load a top list of tabs on screen. **Older versions (3.0 and earlier) have a "configuration" instead of "office" module.**
 
 ### Access
 

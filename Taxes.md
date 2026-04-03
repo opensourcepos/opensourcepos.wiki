@@ -1,11 +1,14 @@
-# Base System Support for Taxes
+[← Back to Configuration](Configuration) | [Home](Home)
+
+---
+
+## Base System Support for Taxes
 
 If your tax requirements are simple then the base system tax is the easiest approach for you.
 
-The base system of OSPOS includes support for a maximum of two tax rates for each item.  Taxes are treated as a sales tax or it can be treated as a value added tax (tax included) - it cannot be mixed.  Whether or not it is to be treated as a sales tax or a VAT tax is established up front.  After sales are made any attempt to switch between the two will result in incorrect numbers in your reports.
+The base system includes support for a maximum of two tax rates for each item. Taxes are treated as a sales tax or it can be treated as a value added tax (tax included) - it cannot be mixed. Whether or not it is to be treated as a sales tax or a VAT tax is established up front. After sales are made any attempt to switch between the two will result in incorrect numbers in your reports.
 
-
-# Destination Based Tax
+## Destination Based Tax
 
 In the United States the sales tax to be collected can be based on the origin address, ship to address, or bill to address (if the product is being shipped).   The rules for collecting taxes are governed by the taxing jurisdiction.
 

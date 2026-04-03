@@ -1,4 +1,3 @@
-# Ubuntu 24.04/22.04 LTS or Linux Mint Installation
 
 [← Back to Installation Guides](Getting-Started-installations) | [Home](Home)
 

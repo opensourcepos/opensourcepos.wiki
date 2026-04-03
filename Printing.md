@@ -1,4 +1,3 @@
-# Printing Configuration
 
 [← Back to Configuration](Configuration) | [Home](Home)
 
