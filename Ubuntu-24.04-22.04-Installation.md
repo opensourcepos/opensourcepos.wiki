@@ -95,7 +95,11 @@ sudo chown -R www-data:www-data /var/www/html
 
 ---
 
-## Step 5: Import Database
+## Step 5: Import Database (Older Versions Only)
+
+⚠️ **Important:** For current releases (stable and unstable), the database is created automatically on first run. **You do NOT need to import database.sql manually.**
+
+This step is only required for older versions:
 
 ```bash
 mysql -u admin -ppointofsale -D ospos < /var/www/html/app/Database/database.sql

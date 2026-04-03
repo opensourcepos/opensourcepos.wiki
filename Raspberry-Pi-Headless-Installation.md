@@ -70,7 +70,10 @@ All installation from root user
 *this command is one line:
 > mysql -u root -e "CREATE SCHEMA ospos;CREATE USER 'admin'@'%' IDENTIFIED BY 'pointofsale';GRANT ALL PRIVILEGES ON ospos . * TO 'admin'@'%' IDENTIFIED BY 'pointofsale' WITH GRANT OPTION;FLUSH PRIVILEGES;"
 
+**(Older versions only)** Import database schema:
 > mysql -u admin -ppointofsale -D ospos < /var/www/html/app/Database/database.sql
+
+> **Note:** For current releases (stable and unstable), the database is created automatically on first run.
 
 *5-20 sec wait
 

@@ -163,7 +163,8 @@ npm install
 cp .env.example .env
 # Edit .env with your database credentials
 
-# 4. Import database
+# 4. (Older versions only) Import database
+# Note: For current releases, database is created automatically on first run
 mysql -u root -p ospos < app/Database/database.sql
 
 # 5. Run development server

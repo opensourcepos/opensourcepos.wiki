@@ -28,7 +28,11 @@
 
 8. Create a new database named `ospos` (or your preferred name).
 
-9. Select the database, go to Import, and browse to locate `app/Database/database.sql` in the OSPOS directory. Select it for import.
+9. **(Older versions only)** Import database schema:
+   
+   > **Note:** For current releases (stable and unstable), the database is created automatically on first run. This step is only needed for older versions.
+   
+   Select the database, go to Import, and browse to locate `app/Database/database.sql`. Select it for import.
 
 10. Configure the database connection by copying `.env.example` to `.env` and editing the following lines:
     

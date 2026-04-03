@@ -23,10 +23,11 @@
 
 1. Download the latest release from [GitHub Releases](https://github.com/opensourcepos/opensourcepos/releases)
 2. Set up a LAMP/LEMP stack with PHP 8.1+
-3. Import `app/Database/database.sql` into MySQL/MariaDB
-4. Configure `.env` with your database credentials
-5. Browse to `http://localhost/public`
-6. Login with `admin` / `pointofsale`
+3. Configure `.env` with your database credentials
+4. Browse to `http://localhost/public`
+5. Login with `admin` / `pointofsale`
+
+> **Note:** For current releases (stable and unstable), the database is created automatically on first run. You do NOT need to import database.sql manually.
 
 ---
 
@@ -93,7 +94,9 @@ mysql -u root -e "GRANT ALL PRIVILEGES ON ospos.* TO 'admin'@'%' IDENTIFIED BY '
 mysql -u root -e "FLUSH PRIVILEGES;"
 ```
 
-#### Step 6: Import Database Schema
+#### Step 6: Import Database Schema (Older Versions Only)
+
+> **Important:** For current releases (stable and unstable), the database is created automatically on first run. **This step is only required for older versions.**
 
 ```bash
 mysql -u admin -ppointofsale -D ospos < /var/www/html/app/Database/database.sql
@@ -198,7 +201,9 @@ mysql -u root -e "GRANT ALL PRIVILEGES ON ospos.* TO 'admin'@'%';"
 mysql -u root -e "FLUSH PRIVILEGES;"
 ```
 
-#### Step 7: Import Database
+#### Step 7: Import Database (Older Versions Only)
+
+> **Important:** For current releases (stable and unstable), the database is created automatically on first run. **This step is only required for older versions.**
 
 ```bash
 mysql -u admin -ppointofsale -D ospos < /var/www/html/app/Database/database.sql
