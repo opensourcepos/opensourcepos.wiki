@@ -1,5 +1,3 @@
-# Email Configuration with Gmail SMTP
-
 [← Back to Configuration](Configuration) | [Home](Home)
 
 ---
