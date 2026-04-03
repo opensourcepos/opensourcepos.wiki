@@ -46,7 +46,7 @@
 - [Localization](Localisation-support)
 - [Taxes](Taxes)
 - [India GST](India-GST)
-- [Email/SMTP](Setting-Up-OSPOS-with-Postfix-and-Gmail-SMTP-Server)
+- [Email Configuration](Email-Configuration)
 - [MySQL 8.x Upgrade](Upgrading-to-MySQL-8.x)
 
 ***
