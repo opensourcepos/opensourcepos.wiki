@@ -64,5 +64,5 @@ By using plain CSV file.
 
 # See Also
 
-* [Getting Started usage](Getting-Started-usage)
-* [Complete feature datasheet](complete-feature-datasheet#complete-list-of-features)
+* [Getting Started Usage](Getting-Started-usage)
+* [Complete Feature Datasheet](Complete-feature-datasheet#complete-list-of-features)

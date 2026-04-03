@@ -60,7 +60,7 @@ A quick overview of those modules can be found at the [Getting Started Usage](Ge
    * Sales Transactions logging
    * Sales Receipt and invoice printing and/or emailing
    * Receiving
-   * [Temporary Item](Temporary-Item)
+   * [Temporary Items](Items#temporary-items)
    * Gift card Support
    * Rewards on customers
    * [Restaurant Tables](Sales-Restaurant)
