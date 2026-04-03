@@ -237,10 +237,9 @@ See [Getting Started Usage](Getting-Started-usage) for detailed configuration.
 
 - [Local Deployment using LEMP (Nginx)](Local-Deployment-using-LEMP)
 - [Local Deployment using MAMP for Windows](Local-Deployment-using-MAMP-for-Windows)
-- [Local Deployment using XAMPP](XAMPP-Installation.)
-- [Deployment on Raspberry Pi](Raspberry-Pi-Headless-Installation)
-- [Ubuntu 24.04/22.04 LTS Install](Ubuntu-24.04-LTS,-22.04-LTS,-or-Linux-Mint-21.3-Cinnamon-Installation)
-- [Ubuntu 20.04 LTS Install](Ubuntu-20.04.4-LTS-Install)
+- [Local Deployment using XAMPP](XAMPP-Installation)
+- [Raspberry Pi Guide](Raspberry-Pi-Installation)
+- [Ubuntu 24.04/22.04 Install](Ubuntu-24.04-22.04-Installation)
 
 ---
 

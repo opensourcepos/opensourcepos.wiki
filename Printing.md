@@ -40,7 +40,7 @@ the CUPS interface for Unixes comes with basic enough support that works as its.
 
 ## Barcode Printing
 
-This feature don't need special settings, of course a printer must be corrrectly configured, continue reading for that. For how to print after, refers to the [DOCS USERS Getting Started: Inventory](DOCS-USERS-Getting-Started-usage#3-inventory) wiki page section.
+This feature doesn't need special settings, but a printer must be correctly configured. For printing instructions, see the [Getting Started Usage: Inventory](Getting-Started-usage#3-inventory) section.
 
 But remenber as we previously mentioned, Our recommended label printer is the Zebra LP 2824 Plus printer with 2 x 1 labels. Other customers have had success with other printers from companies.
 

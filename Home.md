@@ -50,7 +50,7 @@ See the [Complete Feature Datasheet](Complete-feature-datasheet) for more inform
 | [Local LAMP Install](Getting-Started-installations#local-deploy-install-for-unixlinux-environments) | Linux/Mac |
 | [LEMP (Nginx)](Local-Deployment-using-LEMP) | Linux/Nginx |
 | [XAMPP](XAMPP-Installation) | Windows/Mac (testing only) |
-| [Raspberry Pi](Raspberry-Pi-Headless-Installation) | Raspberry Pi |
+| [Raspberry Pi](Raspberry-Pi-Installation) | Raspberry Pi |
 | [Ubuntu 24.04/22.04](Ubuntu-24.04-22.04-Installation) | Ubuntu/Mint |
 | [Windows Local](Windows-Local-Installation) | Windows localhost |
 

@@ -13,7 +13,7 @@ That interface is named [Weblate](https://translate.opensourcepos.org) - sign up
 
 ## Translation Status
 
-- [Getting Started Usage](DOCS-USERS-Getting-Started-usage)
+- [Getting Started Usage](Getting-Started-usage)
 - [Complete Feature List](Complete-feature-datasheet#complete-list-of-features)
 
 [![Translation status](https://translate.opensourcepos.org/widgets/opensourcepos/-/multi-green.svg)](https://translate.opensourcepos.org/engage/opensourcepos/?utm_source=widget)
