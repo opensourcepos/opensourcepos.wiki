@@ -1,92 +1,157 @@
 # Ubuntu 24.04/22.04 LTS or Linux Mint Installation
 
-[← Back to Installation Guides](Getting-Started-installations)
+[← Back to Installation Guides](Getting-Started-installations) | [Home](Home)
 
 ---
 
-**Note:** PHP 8.1 to 8.4 is required. PHP 7.4 and below is NOT supported.
-
-Start with a fresh and clean install of either:
-- Linux Mint 21.3
+This guide covers installation on:
 - Ubuntu 24.04 LTS
 - Ubuntu 22.04 LTS
+- Linux Mint 21.3
 
-## Install LAMP Stack
+⚠️ **PHP 8.1 to 8.4 is required.** PHP 7.4 and below is NOT supported.
 
-`sudo add-apt-repository ppa:ondrej/php`
+---
 
-`sudo apt update`
+## Step 1: Install LAMP Stack
 
-`sudo apt-get install -y apache2 mariadb-server php php-curl php-mysql php-gd php-intl php-bcmath php-mbstring php-xml php-mysqli`
+Add PHP repository and install required packages:
 
-`sudo a2enmod rewrite`
-
-`sudo phpenmod intl gd bcmath curl`
-
-Edit the apache2.conf file with:
-
-`sudo nano /etc/apache2/apache2.conf `
-
-Modify the following section to set **AllowOveride** to **All**:
-
+```bash
+sudo add-apt-repository ppa:ondrej/php
+sudo apt update
+sudo apt-get install -y apache2 mariadb-server php php-curl php-mysql php-gd php-intl php-bcmath php-mbstring php-xml php-mysqli
 ```
+
+Enable required modules:
+
+```bash
+sudo a2enmod rewrite
+sudo phpenmod intl gd bcmath curl
+```
+
+---
+
+## Step 2: Configure Apache
+
+Edit the Apache configuration:
+
+```bash
+sudo nano /etc/apache2/apache2.conf
+```
+
+Find the `<Directory /var/www/>` section and change `AllowOverride` to `All`:
+
+```apache
 <Directory /var/www/>
-	Options Indexes FollowSymLinks 
-	AllowOverride All 
-	Require all granted 
+    Options Indexes FollowSymLinks
+    AllowOverride All
+    Require all granted
 </Directory>
 ```
 
-Reboot apache2:
+Restart Apache:
 
-`sudo systemctl restart apache2`
+```bash
+sudo systemctl restart apache2
+```
 
-Remove the default index.html file:
+Remove default page:
 
-`sudo rm /var/www/html/index.html`
+```bash
+sudo rm /var/www/html/index.html
+```
 
-Create the OSPOS user and database:
+---
 
-`sudo mysql -u root -e "CREATE SCHEMA ospos;CREATE USER 'admin'@'%' IDENTIFIED BY 'pointofsale';GRANT ALL PRIVILEGES ON ospos.* TO 'admin'@'%';FLUSH PRIVILEGES;"`
+## Step 3: Create Database
 
-Download the latest version of OSPOS from the [releases section](https://github.com/opensourcepos/opensourcepos/releases)
+Create the database and user:
 
-Put the zip file in your Downloads folder then rename it to **ospos.zip**
+```bash
+sudo mysql -u root -e "CREATE SCHEMA ospos;"
+sudo mysql -u root -e "CREATE USER 'admin'@'%' IDENTIFIED BY 'pointofsale';"
+sudo mysql -u root -e "GRANT ALL PRIVILEGES ON ospos.* TO 'admin'@'%';"
+sudo mysql -u root -e "FLUSH PRIVILEGES;"
+```
 
-Unzip all the files from the release zip file to /var/www/html/ folder.
+---
 
-`sudo unzip ~/Downloads/ospos.zip -d /var/www/html/`
+## Step 4: Download and Install
 
-Set file ownership:
+1. Download the latest release from [GitHub Releases](https://github.com/opensourcepos/opensourcepos/releases)
+2. Rename the downloaded file to `ospos.zip`
+3. Extract to the web directory:
 
-`sudo chown -R www-data:www-data /var/www/html`
+```bash
+sudo unzip ~/Downloads/ospos.zip -d /var/www/html/
+```
 
-Load the database:
+4. Set ownership:
 
-`mysql -u admin -ppointofsale -D ospos < /var/www/html/app/Database/database.sql`
+```bash
+sudo chown -R www-data:www-data /var/www/html
+```
 
-Open your browser and go to http://localhost/public
+---
 
-Login as _**admin**_ with password _**pointofsale**_
+## Step 5: Import Database
 
-This should upgrade the database and redirect you to log in again.
+```bash
+mysql -u admin -ppointofsale -D ospos < /var/www/html/app/Database/database.sql
+```
 
-Login again as before and system should be operational.
+---
 
-Close your browser and secure the web folders:
+## Step 6: Set Permissions
 
-`sudo chmod 750 /var/www/html/writable/logs`
+Secure the writable directories:
 
-`sudo chmod 750 /var/www/html/writable/uploads`
+```bash
+sudo chmod 750 /var/www/html/writable/logs
+sudo chmod 750 /var/www/html/writable/uploads
+sudo chmod 750 /var/www/html/writable/cache
+sudo chmod 750 /var/www/html/public/uploads/item_pics
+sudo chown -R www-data:www-data /var/www/html/writable
+```
 
-`sudo chmod 750 /var/www/html/writable/cache`
+---
 
-`sudo chmod 750 /var/www/html/public/uploads/item_pics`
+## Step 7: Access the Application
 
-`sudo chown -R www-data:www-data /var/www/html/writable`
+Open your browser and navigate to:
 
-Proceed to add Postfix if you need email service:
+```
+http://localhost/public
+```
 
-https://github.com/opensourcepos/opensourcepos/wiki/Setting-Up-OSPOS-with-Postfix-and-Gmail-SMTP-Server
+**Default credentials:**
+- Username: `admin`
+- Password: `pointofsale`
 
+The application will upgrade the database on first login, then redirect you to log in again.
 
+---
+
+## Optional: Email Setup
+
+For email functionality, see [Setting Up Postfix with Gmail SMTP](Setting-Up-OSPOS-with-Postfix-and-Gmail-SMTP-Server).
+
+---
+
+## Troubleshooting
+
+| Issue | Solution |
+|-------|----------|
+| Blank page | Check `writable/logs/` for errors, ensure permissions are correct |
+| Database error | Verify database credentials in `.env` file |
+| Permission denied | Run `sudo chown -R www-data:www-data /var/www/html` |
+| PHP extensions missing | Run `sudo apt-get install php-curl php-gd php-intl php-bcmath php-mbstring php-xml` |
+
+---
+
+## See Also
+
+- [Minimum Server Requirements](Minimum-Server-Requirements)
+- [Getting Started - Usage](Getting-Started-usage)
+- [Troubleshooting Guide](Error-Logging)

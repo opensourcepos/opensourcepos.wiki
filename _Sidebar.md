@@ -20,7 +20,6 @@
 
 ### Linux
 - [Ubuntu 24.04/22.04](Ubuntu-24.04-22.04-Installation)
-- [Ubuntu 20.04](Ubuntu-20.04-Installation)
 - [LEMP (Nginx)](Local-Deployment-using-LEMP)
 
 ### Raspberry Pi

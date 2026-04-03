@@ -51,7 +51,6 @@ See the [Complete Feature Datasheet](Complete-feature-datasheet) for more inform
 | [LEMP (Nginx)](Local-Deployment-using-LEMP) | Linux/Nginx |
 | [XAMPP](XAMPP-Installation) | Windows/Mac (testing only) |
 | [Raspberry Pi](Raspberry-Pi-Headless-Installation) | Raspberry Pi |
-| [Ubuntu 20.04](Ubuntu-20.04-Installation) | Ubuntu 20.04 LTS |
 | [Ubuntu 24.04/22.04](Ubuntu-24.04-22.04-Installation) | Ubuntu/Mint |
 | [Windows Local](Windows-Local-Installation) | Windows localhost |
 
