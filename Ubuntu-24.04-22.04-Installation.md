@@ -138,7 +138,7 @@ The application will upgrade the database on first login, then redirect you to l
 
 ## Optional: Email Setup
 
-For email functionality, see [Setting Up Postfix with Gmail SMTP](Setting-Up-OSPOS-with-Postfix-and-Gmail-SMTP-Server).
+For email functionality, see [Email Configuration](Email-Configuration).
 
 ---
 
