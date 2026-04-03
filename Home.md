@@ -73,10 +73,6 @@ See the [Complete Feature Datasheet](Complete-feature-datasheet) for more inform
 
 See [Minimum Server Requirements](Minimum-Server-Requirements) for full details.
 
-## Screenshot
-
-![Screenshot](https://user-images.githubusercontent.com/39026625/39675392-1bd817ae-518d-11e8-8856-e17d867e0056.jpg)
-
 ## License
 
 Open Source Point of Sale is licensed under MIT terms. The footer signature must be retained in every page.
