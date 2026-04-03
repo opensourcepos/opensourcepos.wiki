@@ -1,6 +1,12 @@
-**This is only valid if you use the ospos custom1 thru custom10;**
-Backup your files or use a text editor that will undo the changes if things go wrong.
-Line numbers have probably changed since this was written.
+# Custom Sales Field
+
+[← Back to Developer Docs](Development-Index) | [Home](Home)
+
+---
+
+**This is only valid if you use the custom1 thru custom10 fields.**
+
+Backup your files or use a text editor that will undo the changes if things go wrong. Line numbers have probably changed since this was written.
 Open Sale_lib.php and after line 802 add the following custom field. I added it before the price.
 
 ``'custom1' => $item_info->custom1,`` Change this to the custom field you want to add.

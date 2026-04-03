@@ -1,13 +1,12 @@
-erDiagram
-    User {
-        int id PK
-        string name
-        string email
-        string role
-        date created_at
-    }
-    Course {
-        int id PK
+# Employees
+
+[← Back to Usage Guide](Getting-Started-usage) | [Home](Home)
+
+---
+
+## Employee Management
+
+The Employees module allows you to manage user accounts and permissions.
         string title
         string description
         int instructor_id FK

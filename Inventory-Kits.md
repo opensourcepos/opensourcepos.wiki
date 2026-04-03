@@ -1,6 +1,10 @@
-## Items Kits
+# Inventory Kits
 
-Allow to employee group products from inventory so then can sell as combo product by example. This depends of previously loaded [Items](Inventory-Items) to the [Inventory module](Getting-Started-usage#3-inventory) before usage of the Items Kit feature. Please be sure to learn enough about the [Inventory module](Getting-Started-usage#3-inventory) and the [Items](Inventory-Items) management.
+[← Back to Usage Guide](Getting-Started-usage) | [Home](Home)
+
+---
+
+Allows employees to group products from inventory to sell as combo products. This depends on previously loaded [Items](Inventory-Items) in the [Inventory module](Getting-Started-usage#3-inventory).
 
 ### Access
 

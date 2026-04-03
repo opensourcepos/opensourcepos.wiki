@@ -1,13 +1,16 @@
-Because there are users who need additional information about these things, I will in my spare time answer all the questions that come up in issues that are not an OSPOS issue.
+# Webserver Overview
 
-how to use cpanel,
-how to move or backup mysql,
-how to move your webserver,
-More later,
+[← Back to Configuration](Configuration) | [Home](Home)
 
-php and other scripts need a webserver and in most cases a mysql database to use and run them. If you do not have a webserver hosted at one of the many webhosts out there then you will need to have a webserver (Windows: Apache + MySQL + PHP & more) running on your local computer, like Xampp, wamp or my favorite, http://www.uniformserver.com/  
+---
 
-## What version of php am I running?
+This page provides additional information about webservers, PHP, and MySQL for users who need it.
+
+## Overview
+
+PHP and other scripts need a webserver and in most cases a MySQL database to run. If you do not have a webserver hosted at a web host, you will need a webserver running on your local computer (like XAMPP, WAMP, or [Uniform Server](http://www.uniformserver.com/)).
+
+## What version of PHP am I running?
 Load this file (info.php) in your public_html folder, then run the script, mywebsite.com/info.php
 copy this code 
 

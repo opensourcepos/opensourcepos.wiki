@@ -1,18 +1,20 @@
-**NOTE: This guide uses outdated PHP versions. PHP 8.1 to 8.4 is required. Please adapt the PHP version numbers accordingly.**
-
 # Raspberry Pi 3 Model B LEMP Deployment
 
+[← Back to Installation Guides](Getting-Started-installations) | [Home](Home)
+
 ---
+
+> **NOTE:** This guide uses outdated PHP versions. PHP 8.1 to 8.4 is required. Please adapt the PHP version numbers accordingly.
 
 This guide covers deploying with LEMP (Linux, Nginx, MariaDB, PHP) on Raspberry Pi 3 Model B.
 
 For modern PHP versions on Raspberry Pi, you may need to add a repository like `ppa:ondrej/php` on Ubuntu-based systems or use your distribution's package manager.
 
-### Type the following code in your terminal:
+## 1. Update System
 
-`sudo apt update && sudo apt upgrade`
-
-# 2. Update Raspbian/Ubuntu
+```bash
+sudo apt update && sudo apt upgrade
+```
 
 `sudo apt-get update`
 

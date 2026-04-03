@@ -1,6 +1,12 @@
-## How to use scales as an input device
+# Weighted Barcodes
 
-**OSPOS** also can be used for businesses that are based on **weighted items**, example: Dairy Markets, Grocery Shops, Roasteries, Veggies & Fruits Market, etc... 
+[← Back to Configuration](Configuration) | [Home](Home)
+
+---
+
+The application can be used for businesses based on **weighted items**, such as dairy markets, grocery shops, roasteries, and fruit/vegetable markets.
+
+## How to Use Scales as an Input Device 
 
 The idea is that you configure the scale to readout the variables in a fixed string format. Most scales are regular USB devices that can be configured to send keys as if they were a keyboard. One thing you need to do is setup the format in OSPOS so it knows which data goes where.
 

@@ -1,4 +1,10 @@
-OSPOS provides support for many countries, and currency amounts are printed in the local denomination.  In some countries (and some locations) it may be be convenient to be able to print a receipt or invoice in another denomination.
+# Alternate Currency Receipts and Invoices
+
+[← Back to Usage Guide](Getting-Started-usage) | [Home](Home)
+
+---
+
+The application provides support for many countries, and currency amounts are printed in the local denomination. In some countries (and some locations) it may be convenient to print a receipt or invoice in another denomination.
 
 To make this happen each sale to be printed in an alternative denomination requires that the exchange rate be provided.
 

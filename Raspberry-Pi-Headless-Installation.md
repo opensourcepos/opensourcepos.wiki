@@ -1,8 +1,24 @@
-Orange pi one (512ram 4 core H3, 16gb microsdcard)
-Armbian_23.02.2_Orangepione_bullseye_current_5.15.93.img
-All installation from root user
+# Raspberry Pi Headless Installation
 
-> apt update && apt upgrade -y
+[← Back to Installation Guides](Getting-Started-installations) | [Home](Home)
+
+---
+
+This guide covers headless installation on Raspberry Pi or Orange Pi without a monitor or keyboard.
+
+## Hardware Requirements
+
+- Raspberry Pi or Orange Pi (512MB+ RAM recommended)
+- MicroSD card (16GB+ recommended)
+- Network connection (Ethernet or WiFi)
+
+## Installation Steps
+
+### 1. Update System
+
+```bash
+apt update && apt upgrade -y
+```
 
 *5-15 min wait
 

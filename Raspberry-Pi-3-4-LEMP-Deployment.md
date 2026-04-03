@@ -1,17 +1,14 @@
-**NOTE: This guide uses outdated PHP versions. PHP 8.1 to 8.4 is required. Please adapt the PHP version numbers accordingly.**
+# Raspberry Pi 3 & 4 LEMP Deployment
 
-# Raspberry Pi Deployment with LEMP Stack
+[← Back to Installation Guides](Getting-Started-installations) | [Home](Home)
 
 ---
 
+> **NOTE:** This guide uses outdated PHP versions. PHP 8.1 to 8.4 is required. Please adapt the PHP version numbers accordingly.
+
 This guide covers deploying on Raspberry Pi 3 & 4 using LEMP (Linux, Nginx, MariaDB, PHP).
 
-Update repository and software packages. Run the following commands on terminal:
-
-### Type the following code in your terminal:
-
-`sudo apt update`
-`sudo apt update`
+## 1. Updating Software Packages
 
 # 2. Installing Nginx Web Server
 

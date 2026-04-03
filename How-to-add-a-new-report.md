@@ -1,4 +1,10 @@
-Opensourcepos uses the Model-View-Controller paradigm. Therefore you need to work on the three parts in order to achieve your goal of creating a new report.
+# How to Add a New Report
+
+[← Back to Developer Docs](Development-Index) | [Home](Home)
+
+---
+
+The application uses the Model-View-Controller paradigm. Therefore you need to work on the three parts in order to create a new report.
 
 Model -> application\models\reports\yourreportmodelname.php
 Controller -> application\controllers\reports.php (add your controller entry to the list)

@@ -1,12 +1,16 @@
-## 1. Item Kit Features
+# Item Kits
 
-### 1.1. **Quick Order Entry**
+[← Back to Usage Guide](Getting-Started-usage) | [Home](Home)
 
-Provides a way to quickly enter a group of related items into an order.  The user selects the kit and all of the items associated with the kit are added to the order.
+---
 
-No item needs to be created to represent the kit.  Only the items in the kit will need to be added to the item table.
+## Quick Order Entry
 
-### 1.2 **Packaged Items**
+Provides a way to quickly enter a group of related items into an order. The user selects the kit and all of the items associated with the kit are added to the order.
+
+No item needs to be created to represent the kit. Only the items in the kit will need to be added to the item table.
+
+## Packaged Items
 
 This allows a customer to purchase a special package of items (such as a birthday party package promotion) that are bundled together.  The user can enter the package identifier and the package is added to the sales order along with all of the items in the package.
 

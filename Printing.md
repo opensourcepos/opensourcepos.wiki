@@ -1,11 +1,18 @@
-The printing depends of the print setup and the print behavior.. 
-  * [FAQ's](#faqs)
-  * [General Printing Support](#general-printing-support)
-  * [Device Printing Support](#device-printing-support)
-  * [Barcode Printing Support](#barcode-printing)
+# Printing Configuration
+
+[← Back to Configuration](Configuration) | [Home](Home)
+
+---
+
+## Table of Contents
+
+* [FAQ's](#faqs)
+* [General Printing Support](#general-printing-support)
+* [Device Printing Support](#device-printing-support)
+* [Barcode Printing Support](#barcode-printing)
 * [How to printing](#how-to-printing)
   * [Preparation printing for firefox/palemoon](#preparation-printing-for-firefoxpalemoon)
-  * [Preparing printing for Chome/Chromium](#preparing-printing-for-chomechromium)
+  * [Preparing printing for Chrome/Chromium](#preparing-printing-for-chomechromium)
 * [Advanced and Autoprinting](#advanced-and-autoprinting)
   * [Firefox, Palemon, Icecat](#firefox-palemoon-icecat)
   * [Waterfox Classic](#waterfox-classic)

@@ -1,8 +1,16 @@
-The Open Source Point Of Sale has a featured "Table" inside the **Sale**  module among the lot of rest of features, this brief describe how to use for a restaurant. Rest of docs for others modules are in the [Getting Started Usage](Getting-Started-usage) wiki page.
+# Sales Restaurant
 
-Complete module list at [Complete Feature Datasheet](complete-feature-datasheet#complete-list-of-features)
+[← Back to Usage Guide](Getting-Started-usage) | [Home](Home)
 
-The clients are grouped in "Tables", the table then is just act like label for the transaction so can sell to a table with no client or with client... ideal for combination of meetings:
+---
+
+The application has a "Table" feature inside the **Sale** module for restaurant use. For other module documentation, see [Getting Started Usage](Getting-Started-usage).
+
+Complete module list at [Complete Feature Datasheet](Complete-feature-datasheet#complete-list-of-features)
+
+## Restaurant Tables
+
+Clients are grouped in "Tables", acting as labels for transactions. You can sell to a table with or without a client - ideal for meeting combinations.
 
 * First in the **Office** the Restaurant Tables must be enabled.
 * A new Selector box will be show in the **Sale** module, aside of the Sale Mode. 

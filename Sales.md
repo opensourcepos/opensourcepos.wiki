@@ -1,7 +1,12 @@
-## 1. Sales Features
+# Sales
 
+[← Back to Usage Guide](Getting-Started-usage) | [Home](Home)
 
-## 2. Definitions/Structure
+---
+
+## Sales Features
+
+## Definitions/Structure
 ![sales](https://github.com/jekkos/opensourcepos/blob/master/design/sales.png)
 
 Not yet included in the entity diagram is the following field which was added to both the `sales_items` table and the `sales_suspended~items` table.  The field is `print_option`.  The values are ..

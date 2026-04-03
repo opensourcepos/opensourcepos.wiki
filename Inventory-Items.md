@@ -1,6 +1,10 @@
-## Items and Items Kits
+# Inventory Items
 
-Allow to employee load a product to the inventory so then have some stock. Start by clicking the Items button. This will load up your list of items if there any loaded.
+[← Back to Usage Guide](Getting-Started-usage) | [Home](Home)
+
+---
+
+Allows employees to load products into inventory. Start by clicking the Items button. This will load your list of items.
 
 ### Access
 

@@ -1,16 +1,23 @@
+# Printing Support
+
+[← Back to Configuration](Configuration) | [Home](Home)
+
+---
+
 The printing feature depends on the print setup and the print behaviour.
 
-  * [General Printing Support](#general-printing-support)
-  * [Device Printing Support](#device-printing-support)
-  * [Barcode Printing Support](#barcode-printing)
+## Table of Contents
+
+* [General Printing Support](#general-printing-support)
+* [Device Printing Support](#device-printing-support)
+* [Barcode Printing Support](#barcode-printing)
 * [How to printing](#how-to-printing)
   * [Preparation printing for firefox/palemoon](#preparation-printing-for-firefoxpalemoon)
-  * [Preparing printing for Chome/Chromium](#preparing-printing-for-chomechromium)
+  * [Preparing printing for Chrome/Chromium](#preparing-printing-for-chomechromium)
 * [Advanced and Autoprinting](#advanced-and-autoprinting)
   * [Firefox, Palemon, Icecat](#firefox-palemoon-icecat)
   * [Chrome](#chrome)
   * [Fiscal printing](#fiscal-printing)
-
 
 ## General Printing Support
 

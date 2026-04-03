@@ -1,8 +1,14 @@
-This page is being tossed out as a starting for organizing and collecting design specs for the new purchasing feature.  I'm going to run through all of the issues tonight and start extracting what we've asked for and try to fit them into this organization.  My particular requirements will be to fulfill the purchase tracking needs of a small RV parts, repair, and service shop.
+# Purchasing
+
+[← Back to Usage Guide](Getting-Started-usage) | [Home](Home)
+
+---
+
+This page organizes and collects design specs for the purchasing feature.
 
 ## Requirements/Features
 
-_Please add whatever features you need to have supported by the purchasing module of OSPOS with as much explanation as you feel is needed remembering that terms used in one country or that are industry specific might need to be elaborated so that the developer better understands._
+_Please add whatever features you need to have supported by the purchasing module with as much explanation as you feel is needed. Remember that terms used in one country or that are industry specific might need to be elaborated so that the developer better understands._
 
 * Must be able to record purchases placed by phone directly to the vendor. In other words, the status is already "order placed with supplier".
 * When inventory is received the purchase order can be located by supplier id, supplier name, due date, or item name.

@@ -1,12 +1,20 @@
-### Version 3.4 of MySQL will support the latest 8.x versions of MySQL.
+# Upgrading to MySQL 8.x
 
-If you are starting with a clean install then you need to make sure that the version of MySQL that you want to start with is installed and ready to use.
+[← Back to Configuration](Configuration) | [Home](Home)
 
-**Important:** If you are upgrading from an existing site that was using a 5.6 or 5.7 version of MySQL, then it is necessary that you first upgrade your existing site without changing your version of MySQL.
+---
 
-The migration will make the necessary database changes needed to make OSPOS compatible with MySQL 8.x.
+Version 3.4 and later support MySQL 8.x.
 
-After the upgrade is complete then you can upgrade the database.  Then general steps are:
+## Prerequisites
+
+If you are starting with a clean install, ensure the version of MySQL you want is installed and ready to use.
+
+> **Important:** If you are upgrading from an existing site using MySQL 5.6 or 5.7, first upgrade your existing site without changing your MySQL version.
+
+The migration will make the necessary database changes needed for MySQL 8.x compatibility.
+
+## Upgrade Steps
 
 1. Save your database.
 
@@ -14,6 +22,6 @@ After the upgrade is complete then you can upgrade the database.  Then general s
 
 3. Install the new version of MySQL 8.x
 
-4. If you were doing an "in place" upgrade then you should be okay.  See https://dev.mysql.com/blog-archive/inplace-upgrade-from-mysql-5-7-to-mysql-8-0/ for "how to" information.
+4. If you were doing an "in place" upgrade then you should be okay. See [MySQL In-Place Upgrade](https://dev.mysql.com/blog-archive/inplace-upgrade-from-mysql-5-7-to-mysql-8-0/) for details.
 
-5.  If you are not doing "in place" (i.e. running multiple development/test environments), then import your data from the export script created in step 2.
+5. If you are not doing "in place" (i.e. running multiple development/test environments), then import your data from the export script created in step 2.

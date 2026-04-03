@@ -1,9 +1,15 @@
-The following Import features are supported:
+# Import Data from CSV
+
+[← Back to Usage Guide](Getting-Started-usage) | [Home](Home)
+
+---
+
+## Supported Import Features
 
 * [Importing Items](#importing-items)
 * [Importing Customers](#importing-customers)
 
-# Importing Items
+## Importing Items
 
 You can manually insert each product one by one, but this becomes cumbersome with large numbers of products.  For this reason, a Comma-Separated Values (CSV) import function has been introduced.
 
