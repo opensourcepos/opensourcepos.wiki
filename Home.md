@@ -65,7 +65,7 @@ See the [Complete Feature Datasheet](Complete-feature-datasheet) for more inform
 | Component | Minimum | Recommended |
 |-----------|---------|-------------|
 | **PHP** | 8.2 | 8.3 - 8.4 |
-| **MySQL/MariaDB** | 5.7 / 10.x | 8.0 / 10.5+ |
+| **MySQL/MariaDB** | 5.7 / 10.x | 8.0+ / 10.6+ |
 | **Apache** | 2.4 | 2.4 |
 | **Browser** | Firefox 34+, Chrome 40+ | Modern browser |
 
