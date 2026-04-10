@@ -66,7 +66,7 @@ See the [Complete Feature Datasheet](Complete-feature-datasheet) for more inform
 |-----------|---------|-------------|
 | **PHP** | 8.2 | 8.3 - 8.4 |
 | **MySQL/MariaDB** | 5.7 / 10.x | 8.0+ / 10.6+ |
-| **Apache** | 2.4 | 2.4 |
+| **Apache** | 2.4 | 2.4.64+ |
 | **Browser** | Firefox 34+, Chrome 40+ | Modern browser |
 
 ⚠️ **PHP ≤ 8.1 is NOT supported**
