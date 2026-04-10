@@ -64,12 +64,12 @@ See the [Complete Feature Datasheet](Complete-feature-datasheet) for more inform
 
 | Component | Minimum | Recommended |
 |-----------|---------|-------------|
-| **PHP** | 8.1 | 8.3 - 8.4 |
+| **PHP** | 8.2 | 8.3 - 8.4 |
 | **MySQL/MariaDB** | 5.7 / 10.x | 8.0 / 10.5+ |
 | **Apache** | 2.4 | 2.4 |
 | **Browser** | Firefox 34+, Chrome 40+ | Modern browser |
 
-⚠️ **PHP ≤ 7.4 is NOT supported**
+⚠️ **PHP ≤ 8.1 is NOT supported**
 
 See [Minimum Server Requirements](Minimum-Server-Requirements) for full details.
 
