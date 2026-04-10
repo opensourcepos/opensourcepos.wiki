@@ -9,8 +9,8 @@ This page lists the minimum and recommended server requirements for running Open
 
 | Requirement | Minimum | Recommended |
 |-------------|---------|-------------|
-| PHP Version | 8.1 | 8.3 - 8.4 |
-| PHP ≤ 7.4 | NOT supported | Use PHP 8.1+ |
+| PHP Version | 8.2 | 8.3 - 8.4 |
+| PHP ≤ 8.1 | NOT supported | Use PHP 8.2+ |
 
 ### Required PHP Extensions
 
@@ -32,7 +32,7 @@ The following PHP extensions must be installed and enabled:
 | Database | Minimum | Recommended |
 |----------|---------|-------------|
 | MySQL | 5.7 | 8.0+ |
-| MariaDB | 10.0 | 10.5+ |
+| MariaDB | 10.0 | 10.6+ |
 
 **Note:** Percona Server is also compatible as a MySQL replacement.
 
