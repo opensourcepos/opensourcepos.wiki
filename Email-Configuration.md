@@ -102,4 +102,4 @@ You should now be able to send receipts and invoices directly from OSPOS using y
 ## See Also
 
 - [Configuration](Configuration)
-- [Minimum Server Requirements](Minimum-Server-Requirements)
+- [Server Requirements](https://github.com/opensourcepos/opensourcepos/blob/master/docs/INSTALL.md#server-requirements)

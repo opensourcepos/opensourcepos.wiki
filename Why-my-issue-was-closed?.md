@@ -7,6 +7,6 @@ The contributors and developers are glad to help you, but we also need you to he
 
 ## Issue Requirements
 
-Please read the [Getting Started installations](Getting-Started-installations) guide carefully.
+Please read the [Installation guide](https://github.com/opensourcepos/opensourcepos/blob/master/docs/INSTALL.md) carefully.
 
 **Issues are closed if the requested information from the template is not provided.**

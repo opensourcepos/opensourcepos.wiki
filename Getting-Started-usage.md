@@ -1,9 +1,9 @@
 
-[← Back to Home](Home) | [Installation](Getting-Started-installations)
+[← Back to Home](Home) | [Installation](https://github.com/opensourcepos/opensourcepos/blob/master/docs/INSTALL.md)
 
 ---
 
-After having successfully [installed](Getting-Started-installations) and logged in, you will see a main menu screen.
+After having successfully [installed](https://github.com/opensourcepos/opensourcepos/blob/master/docs/INSTALL.md) and logged in, you will see a main menu screen.
 
 All those icons are **Modules** that can be enabled or disabled for each **Employee**. The complete list of features per module is described in the [Complete Feature Datasheet](Complete-feature-datasheet#complete-list-of-features).
 

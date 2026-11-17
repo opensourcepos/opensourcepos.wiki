@@ -1,5 +1,5 @@
 
-[← Back to Home](Home) | [Installation](Getting-Started-installations) | [Error Logging](Error-Logging)
+[← Back to Home](Home) | [Installation](https://github.com/opensourcepos/opensourcepos/blob/master/docs/INSTALL.md) | [Error Logging](Error-Logging)
 
 ---
 
@@ -36,7 +36,7 @@ Open Source Point of Sale is an open source application evolved from [PHP Point 
 
 ## Server Requirements
 
-For full details, see [Minimum Server Requirements](Minimum-Server-Requirements).
+For full details, see [INSTALL.md](https://github.com/opensourcepos/opensourcepos/blob/master/docs/INSTALL.md#server-requirements) in the repository.
 
 ### Summary Table
 
@@ -280,8 +280,8 @@ Detailed documentation for specific features:
 - [Development Environment Setup](Development-Environment)
 - [Error Logging](Error-Logging)
 - [Adding Translations](Adding-translations)
-- [Minimum Server Requirements](Minimum-Server-Requirements)
-- [Getting Started - Installation](Getting-Started-installations)
+- [Server Requirements](https://github.com/opensourcepos/opensourcepos/blob/master/docs/INSTALL.md#server-requirements)
+- [Installation](https://github.com/opensourcepos/opensourcepos/blob/master/docs/INSTALL.md)
 
 ---
 

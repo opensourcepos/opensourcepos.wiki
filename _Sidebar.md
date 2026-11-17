@@ -2,38 +2,23 @@
 
 - [**Home**](Home)
 - [**Demo**](https://demo.opensourcepos.org/)
-- [**Requirements**](Minimum-Server-Requirements)
+- [**Installation (repo)**](https://github.com/opensourcepos/opensourcepos/blob/master/docs/INSTALL.md)
 
 ***
 
 ## Getting Started
 
-- [Installation Guide](Getting-Started-installations)
+- [Installation & Requirements](https://github.com/opensourcepos/opensourcepos/blob/master/docs/INSTALL.md) (repo)
+- [Community install guides](https://github.com/opensourcepos/opensourcepos/tree/master/docs/install) (repo)
 - [Usage Guide](Getting-Started-usage)
-- [Server Requirements](Minimum-Server-Requirements)
 - [Feature List](Complete-feature-datasheet)
 - [Hardware Support](Supported-hardware-datasheet)
 
 ***
 
-## Installation
+## Upgrading
 
-### Linux
-- [Ubuntu 24.04/22.04](Ubuntu-24.04-22.04-Installation)
-- [LEMP (Nginx)](Local-Deployment-using-LEMP)
-
-### Raspberry Pi
-- [Raspberry Pi Guide](Raspberry-Pi-Installation)
-
-### Windows/Mac
-- [XAMPP (Testing)](XAMPP-Installation)
-- [MAMP for Windows](Local-Deployment-using-MAMP-for-Windows)
-- [Windows Local](Windows-Local-Installation)
-- [IIS Deployment](IIS-Deployment)
-
-### Cloud/Docker
-- [Docker Install](Getting-Started-installations#local-docker-install)
-- [DigitalOcean](Getting-Started-installations#cloud-deploy-installation)
+- [How to Upgrade](https://github.com/opensourcepos/opensourcepos/blob/master/docs/UPGRADE.md) (repo, incl. MySQL 8.x)
 
 ***
 
@@ -47,7 +32,6 @@
 - [Taxes](Taxes)
 - [India GST](India-GST)
 - [Email Configuration](Email-Configuration)
-- [MySQL 8.x Upgrade](Upgrading-to-MySQL-8.x)
 
 ***
 
@@ -86,7 +70,6 @@
 - [Development Index](Development-Index)
 - [Dev Environment](Development-Environment)
 - [Error Logging](Error-Logging)
-- [Webserver Overview](Webserver-Overview)
 
 ### Customization
 - [Item Attributes](Item-Attributes)

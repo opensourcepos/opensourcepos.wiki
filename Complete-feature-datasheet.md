@@ -7,7 +7,7 @@
   * [Quick Overview of Features](#quick-overview-of-features)
   * [Complete List of Features](#complete-list-of-features)
 * **See also**:
-  * [Getting Started Installations](Getting-Started-installations)
+  * [Installation](https://github.com/opensourcepos/opensourcepos/blob/master/docs/INSTALL.md)
   * [Getting Started Usage](Getting-Started-usage)
   * [Printing general info](Printing)
   * [Wiki Home](Home)
@@ -28,7 +28,7 @@ Please for complete feature see the [Complete List of Features](#complete-list-o
 | Gift Card and Rewards | Issue gift cards from as a payment method, Customers rewards | Management of accounting gift cards, expired dates on rewards |
 
 * **See also**:
-  * [Getting Started Installations](Getting-Started-installations)
+  * [Installation](https://github.com/opensourcepos/opensourcepos/blob/master/docs/INSTALL.md)
   * [Getting Started Usage](Getting-Started-usage)
   * [Printing general info](Printing)
   * [Wiki Home](Home)
@@ -102,7 +102,7 @@ A quick overview of those modules can be found at the [Getting Started Usage](Ge
 
 ## See also
 
-  * [Getting Started Installations](Getting-Started-installations)
+  * [Installation](https://github.com/opensourcepos/opensourcepos/blob/master/docs/INSTALL.md)
   * [Getting Started Usage](Getting-Started-usage)
   * [Printing general info](Printing)
   * [Wiki Home](Home)

@@ -1,6 +1,6 @@
 # Open Source Point of Sale
 
-[Demo](https://demo.opensourcepos.org/) | [Requirements](Minimum-Server-Requirements) | [Installation](Getting-Started-installations) | [Usage Guide](Getting-Started-usage)
+[Demo](https://demo.opensourcepos.org/) | [Installation](https://github.com/opensourcepos/opensourcepos/blob/master/docs/INSTALL.md) | [Usage Guide](Getting-Started-usage)
 
 ---
 
@@ -25,9 +25,9 @@ See the [Complete Feature Datasheet](Complete-feature-datasheet) for more inform
 
 | Topic | Description |
 |-------|-------------|
-| [Getting Started - Installation](Getting-Started-installations) | Install on your server |
+| [Installation (repo)](https://github.com/opensourcepos/opensourcepos/blob/master/docs/INSTALL.md) | Install on your server (official docs) |
+| [Upgrading (repo)](https://github.com/opensourcepos/opensourcepos/blob/master/docs/UPGRADE.md) | Upgrade an existing installation |
 | [Getting Started - Usage](Getting-Started-usage) | Learn how to use the application |
-| [Minimum Server Requirements](Minimum-Server-Requirements) | System requirements |
 | [Hardware Support](Supported-hardware-datasheet) | Supported printers, scanners, etc. |
 | [Printing Configuration](Printing) | Configure receipt printers |
 | [Weighted Barcodes](Weighted-Barcodes) | Configure scale barcodes |
@@ -44,15 +44,15 @@ See the [Complete Feature Datasheet](Complete-feature-datasheet) for more inform
 
 ### Installation Guides
 
-| Guide | Platform |
+Installation and server requirements now live in the repository (the source of
+truth, kept up to date with each release):
+
+| Guide | Location |
 |-------|----------|
-| [Docker Install](Getting-Started-installations#local-docker-install) | Docker (recommended) |
-| [Local LAMP Install](Getting-Started-installations#local-deploy-install-for-unixlinux-environments) | Linux/Mac |
-| [LEMP (Nginx)](Local-Deployment-using-LEMP) | Linux/Nginx |
-| [XAMPP](XAMPP-Installation) | Windows/Mac (testing only) |
-| [Raspberry Pi](Raspberry-Pi-Installation) | Raspberry Pi |
-| [Ubuntu 24.04/22.04](Ubuntu-24.04-22.04-Installation) | Ubuntu/Mint |
-| [Windows Local](Windows-Local-Installation) | Windows localhost |
+| [INSTALL.md](https://github.com/opensourcepos/opensourcepos/blob/master/docs/INSTALL.md) | Requirements, local, Docker, Nginx+Docker, cloud (official) |
+| [Community guides](https://github.com/opensourcepos/opensourcepos/tree/master/docs/install) | Raspberry Pi, Nginx/LEMP, XAMPP, IIS |
+| [BUILD.md](https://github.com/opensourcepos/opensourcepos/blob/master/docs/BUILD.md) | Build from source |
+| [UPGRADE.md](https://github.com/opensourcepos/opensourcepos/blob/master/docs/UPGRADE.md) | Upgrading (incl. MySQL 8.x) |
 
 ## Support
 
@@ -71,7 +71,7 @@ See the [Complete Feature Datasheet](Complete-feature-datasheet) for more inform
 
 ⚠️ **PHP ≤ 8.1 is NOT supported**
 
-See [Minimum Server Requirements](Minimum-Server-Requirements) for full details.
+See the [Server Requirements section of INSTALL.md](https://github.com/opensourcepos/opensourcepos/blob/master/docs/INSTALL.md#server-requirements) for full details.
 
 ## License
 
